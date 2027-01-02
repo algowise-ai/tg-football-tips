@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <base href="https://algowise-ai.github.io/tg-football-tips/" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>噪音反買 · TG Football Tips</title>
+  <link rel="stylesheet" href="static/style.css" />
+<!-- algowise-theme-head -->
+<script>
+(function(){try{var m=localStorage.getItem("algowise-theme")||"system";
+document.documentElement.setAttribute("data-theme",m);
+var dark=window.matchMedia("(prefers-color-scheme: dark)").matches;
+var r=m==="light"?"light":m==="dark"?"dark":(dark?"dark":"light");
+document.documentElement.setAttribute("data-theme-resolved",r);
+}catch(e){}})();
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">⚽</span><span>TG Football Tips</span></div>
+    <nav>
+      <a href="index.html" class="">總覽</a>
+      <a href="channels.html" class="">頻道計分</a>
+      <a href="profile.html" class="">頻道判斷</a>
+      <a href="copybet.html" class="">跟注飛</a>
+      
+      <a href="fade.html" class="">反買</a>
+      <a href="fade_noise.html" class="active">噪音反買</a>
+      <a href="polymarket.html" class="">Polymarket 對比</a>
+      <a href="tipsme.html" class="">Tipsme</a>
+      <a href="api/summary.json" class="muted">API</a>
+    </nav>
+  </header>
+  <main class="container">
+    
+<h1>噪音反買（PAPER 模擬）</h1>
+
+
+
+
+<div class="tabs" id="channel-filter">
+  <a href="fade_noise.html" class="">全部（640）</a>
+  
+  <a href="fade_noise-ch-10.html" class="">巴西仔（6）</a>
+  
+  <a href="fade_noise-ch-5.html" class="">臉子哥（171）</a>
+  
+  <a href="fade_noise-ch-296.html" class="active">美加墨共贏（124）</a>
+  
+  <a href="fade_noise-ch-18.html" class="">太子（22）</a>
+  
+  <a href="fade_noise-ch-6.html" class="">阿木（62）</a>
+  
+  <a href="fade_noise-ch-31.html" class="">boyboyboytips（75）</a>
+  
+  <a href="fade_noise-ch-9.html" class="">大天二（53）</a>
+  
+  <a href="fade_noise-ch-19.html" class="">小太陽（27）</a>
+  
+  <a href="fade_noise-ch-34.html" class="">瑶姐（39）</a>
+  
+  <a href="fade_noise-ch-30.html" class="">landguygamble（61）</a>
+  
+</div>
+
+<div class="note" style="margin-top:-0.4rem;margin-bottom:0.8rem">已篩選頻道：<b>美加墨共贏</b> · 下方卡牌／飛表／累計只計此頻道（分析用）</div>
+
+<div class="note" style="margin-top:0"><b>PAPER 模擬，唔落注、唔推送 Telegram。</b>反買 Live 噪音五頻道（巴西仔／臉子哥／美加墨／太子／阿木）同一池同一線對面；平注 HK$200；起始本金 HK$10,000（1u = HK$200）。獨立 table <code>fade_noise</code>，唔同 classic <a href="fade.html">反買·至尊／曹達華</a>／跟注飛。由 2026-10-15 09:20 起。</div>
+<div class="cards" id="risk">
+  <div class="card"><div class="label">本金</div><div class="value">9,029</div><div class="sub">起始 10,000 · 未結注 200</div></div>
+  <div class="card"><div class="label">每注</div><div class="value">200</div><div class="sub">平注 · 1u = HK$200</div></div>
+  <div class="card"><div class="label">記錄</div><div class="value">124</div><div class="sub">未結 1 · 已結 123</div></div>
+  <div class="card"><div class="label">已結 贏/輸/走</div><div class="value">63/59/1</div><div class="sub">命中 51.6%</div></div>
+  <div class="card"><div class="label">累計盈虧</div><div class="value neg">-971</div><div class="sub">-4.86u · ROI -3.9%</div></div>
+  <div class="card"><div class="label">新飛</div><div class="value pos">可以</div><div class="sub">sleeve 開啟</div></div>
+</div>
+
+
+
+
+<div class="panel section" id="slips-open"><h2>今日 / 未結</h2>
+
+<div class="table-wrap"><table class="table compact dense"><thead><tr>
+  <th>N#</th><th>記錄時間</th><th>頻道</th><th>場次／開賽</th><th>賽事</th><th>貼士方</th><th>反買方</th>
+  <th class="num">反買賠率</th><th class="num">平注</th><th>結果</th><th class="num">平注盈虧</th><th class="num">u</th><th>結算</th>
+</tr></thead><tbody>
+<tr>
+  <td>640 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2027-01-02 19:18:00">01-02 19:18</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2027-01-02 19:30:00">FB1105<span class="sub2">開賽 01-02 19:30</span></td>
+  <td class="wrap">卡利亞里 對 熱拿亞</td>
+  <td class="wrap small">讓球：主 卡利亞里 [0] @1.92</td>
+  <td class="wrap">客 熱拿亞 [0]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="open"><span class="status open">未結</span></td>
+  <td class="num ">-</td>
+  <td class="num">-</td>
+  <td class="wrap-wide small muted"></td>
+</tr><tr>
+  <td>635 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2027-01-01 22:31:04">01-01 22:31</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2027-01-02 00:30:00">FB1052<span class="sub2">開賽 01-02 00:30</span></td>
+  <td class="wrap">艾納斯 對 希拉爾</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.89</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.81</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+162</td>
+  <td class="num">+0.81</td>
+  <td class="wrap-wide small muted">score: HKJC FB1052 FT 0-1; corners 2-4 (total 6); line 10.5 under -&gt; won</td>
+</tr>
+</tbody></table></div>
+
+</div>
+<div class="panel section" id="slips-history"><h2>歷史（全部 篩選後 記錄）</h2>
+
+
+<div class="table-wrap"><table class="table compact dense"><thead><tr>
+  <th>N#</th><th>記錄時間</th><th>頻道</th><th>場次／開賽</th><th>賽事</th><th>貼士方</th><th>反買方</th>
+  <th class="num">反買賠率</th><th class="num">平注</th><th>結果</th><th class="num">平注盈虧</th><th class="num">u</th><th>結算</th>
+</tr></thead><tbody>
+<tr>
+  <td>640 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2027-01-02 19:18:00">01-02 19:18</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2027-01-02 19:30:00">FB1105<span class="sub2">開賽 01-02 19:30</span></td>
+  <td class="wrap">卡利亞里 對 熱拿亞</td>
+  <td class="wrap small">讓球：主 卡利亞里 [0] @1.92</td>
+  <td class="wrap">客 熱拿亞 [0]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="open"><span class="status open">未結</span></td>
+  <td class="num ">-</td>
+  <td class="num">-</td>
+  <td class="wrap-wide small muted"></td>
+</tr><tr>
+  <td>635 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2027-01-01 22:31:04">01-01 22:31</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2027-01-02 00:30:00">FB1052<span class="sub2">開賽 01-02 00:30</span></td>
+  <td class="wrap">艾納斯 對 希拉爾</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.89</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.81</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+162</td>
+  <td class="num">+0.81</td>
+  <td class="wrap-wide small muted">score: HKJC FB1052 FT 0-1; corners 2-4 (total 6); line 10.5 under -&gt; won</td>
+</tr><tr>
+  <td>631 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2027-01-01 18:11:11">01-01 18:11</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2027-01-01 20:30:00">FB1076<span class="sub2">開賽 01-01 20:30</span></td>
+  <td class="wrap">米禾爾 對 狼隊</td>
+  <td class="wrap small">角球大細：細 [10.5] @1.84</td>
+  <td class="wrap">大 [10.5]</td>
+  <td class="num">1.86</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+172</td>
+  <td class="num">+0.86</td>
+  <td class="wrap-wide small muted">score: HKJC FB1076 FT 2-0; corners 3-9 (total 12); line 10.5 over -&gt; won</td>
+</tr><tr>
+  <td>626 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-31 15:22:23">12-31 15:22</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-31 16:00:00">FB1015<span class="sub2">開賽 12-31 16:00</span></td>
+  <td class="wrap">中岸水手 對 墨爾本城</td>
+  <td class="wrap small">讓球：客 墨爾本城 [-1] @2.07</td>
+  <td class="wrap">主 中岸水手 [+1]</td>
+  <td class="num">1.72</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB1015 FT 2-5; line +1 home -&gt; lost</td>
+</tr><tr>
+  <td>607 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-29 22:40:29">12-29 22:40</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-30 03:30:00">FB0998<span class="sub2">開賽 12-30 03:30</span></td>
+  <td class="wrap">熱刺 對 白禮頓</td>
+  <td class="wrap small">讓球：客 白禮頓 [0/-0.5] @1.97</td>
+  <td class="wrap">主 熱刺 [0/+0.5]</td>
+  <td class="num">1.83</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+83</td>
+  <td class="num">+0.41</td>
+  <td class="wrap-wide small muted">score: HKJC FB0998 FT 1-1; line 0/+0.5 home -&gt; half_won</td>
+</tr><tr>
+  <td>605 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-29 16:14:32">12-29 16:14</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-29 16:45:00">FB0990<span class="sub2">開賽 12-29 16:45</span></td>
+  <td class="wrap">墨爾本勝利 對 威靈頓鳳凰</td>
+  <td class="wrap small">角球大細：細 [10.5] @1.91</td>
+  <td class="wrap">大 [10.5]</td>
+  <td class="num">1.79</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+158</td>
+  <td class="num">+0.79</td>
+  <td class="wrap-wide small muted">score: HKJC FB0990 FT 1-2; corners 12-1 (total 13); line 10.5 over -&gt; won</td>
+</tr><tr>
+  <td>604 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-29 16:14:32">12-29 16:14</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-29 16:45:00">FB0990<span class="sub2">開賽 12-29 16:45</span></td>
+  <td class="wrap">墨爾本勝利 對 威靈頓鳳凰</td>
+  <td class="wrap small">讓球：客 威靈頓鳳凰 [0/+0.5] @1.83</td>
+  <td class="wrap">主 墨爾本勝利 [0/-0.5]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0990 FT 1-2; line -0.5/0 home -&gt; lost</td>
+</tr><tr>
+  <td>590 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-27 21:00:33">12-27 21:00</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-27 22:00:00">FB0910<span class="sub2">開賽 12-27 22:00</span></td>
+  <td class="wrap">高雲地利 對 車路士</td>
+  <td class="wrap small">讓球：客 車路士 [-0.5/-1] @1.73</td>
+  <td class="wrap">主 高雲地利 [+0.5/+1]</td>
+  <td class="num">2.09</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0910 FT 1-3; line +0.5/+1 home -&gt; lost</td>
+</tr><tr>
+  <td>587 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-27 18:24:57">12-27 18:24</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-27 19:00:00">FB0960<span class="sub2">開賽 12-27 19:00</span></td>
+  <td class="wrap">春武里 對 素可泰</td>
+  <td class="wrap small">角球大細：大 [9.5] @2.00</td>
+  <td class="wrap">細 [9.5]</td>
+  <td class="num">1.72</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+144</td>
+  <td class="num">+0.72</td>
+  <td class="wrap-wide small muted">score: HKJC FB0960 FT 2-0; corners 4-3 (total 7); line 9.5 under -&gt; won</td>
+</tr><tr>
+  <td>586 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-27 16:04:44">12-27 16:04</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-27 17:00:00">FB0912<span class="sub2">開賽 12-27 17:00</span></td>
+  <td class="wrap">阿德萊德聯 對 中岸水手</td>
+  <td class="wrap small">入球大細：大 [3/3.5] @1.77</td>
+  <td class="wrap">細 [3/3.5]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+93</td>
+  <td class="num">+0.47</td>
+  <td class="wrap-wide small muted">score: HKJC FB0912 FT 3-0; line 3/3.5 under -&gt; half_won</td>
+</tr><tr>
+  <td>566 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-23 22:02:47">12-23 22:02</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-24 00:00:00">FB0908<span class="sub2">開賽 12-24 00:00</span></td>
+  <td class="wrap">吉達艾阿里 對 艾納斯</td>
+  <td class="wrap small">讓球：客 艾納斯 [0/-0.5] @1.84</td>
+  <td class="wrap">主 吉達艾阿里 [0/+0.5]</td>
+  <td class="num">1.92</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0908 FT 1-3; line 0/+0.5 home -&gt; lost</td>
+</tr><tr>
+  <td>564 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-23 16:22:33">12-23 16:22</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-23 17:30:00">FB0881<span class="sub2">開賽 12-23 17:30</span></td>
+  <td class="wrap">町田澤維亞 對 柏雷素爾</td>
+  <td class="wrap small">讓球：主 町田澤維亞 [0] @2.00</td>
+  <td class="wrap">客 柏雷素爾 [0]</td>
+  <td class="num">1.77</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+154</td>
+  <td class="num">+0.77</td>
+  <td class="wrap-wide small muted">score: HKJC FB0881 FT 1-4; line 0 away -&gt; won</td>
+</tr><tr>
+  <td>563 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-23 15:45:22">12-23 15:45</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-23 18:00:00">FB0893<span class="sub2">開賽 12-23 18:00</span></td>
+  <td class="wrap">鹿島鹿角 對 清水心跳</td>
+  <td class="wrap small">讓球：客 清水心跳 [+0.5/+1] @1.98</td>
+  <td class="wrap">主 鹿島鹿角 [-0.5/-1]</td>
+  <td class="num">1.79</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+158</td>
+  <td class="num">+0.79</td>
+  <td class="wrap-wide small muted">score: HKJC FB0893 FT 2-0; line -1/-0.5 home -&gt; won</td>
+</tr><tr>
+  <td>562 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-23 15:45:22">12-23 15:45</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-23 18:00:00">FB0882<span class="sub2">開賽 12-23 18:00</span></td>
+  <td class="wrap">FC橫濱 對 橫濱水手</td>
+  <td class="wrap small">角球大細：細 [9.5] @1.95</td>
+  <td class="wrap">大 [9.5]</td>
+  <td class="num">1.75</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0882 FT 2-1; corners 2-4 (total 6); line 9.5 over -&gt; lost</td>
+</tr><tr>
+  <td>560 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-20 01:12:25">12-20 01:12</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-20 01:30:00">FB0726<span class="sub2">開賽 12-20 01:30</span></td>
+  <td class="wrap">奧沙辛拿 對 維拉利爾</td>
+  <td class="wrap small">讓球：客 維拉利爾 [0/-0.5] @1.80</td>
+  <td class="wrap">主 奧沙辛拿 [0/+0.5]</td>
+  <td class="num">2.01</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0726 FT 1-3; line 0/+0.5 home -&gt; lost</td>
+</tr><tr>
+  <td>555 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-19 22:08:45">12-19 22:08</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-19 23:00:00">FB1004<span class="sub2">開賽 12-19 23:00</span></td>
+  <td class="wrap">般尼茅夫 對 高雲地利</td>
+  <td class="wrap small">讓球：客 高雲地利 [+1/+1.5] @2.01</td>
+  <td class="wrap">主 般尼茅夫 [-1/-1.5]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB1004 FT 1-1; line -1.5/-1 home -&gt; lost</td>
+</tr><tr>
+  <td>554 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-19 18:25:38">12-19 18:25</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-19 20:00:00">FB0763<span class="sub2">開賽 12-19 20:00</span></td>
+  <td class="wrap">聖保利 對 哈化柏林</td>
+  <td class="wrap small">入球大細：大 [3/3.5] @1.97</td>
+  <td class="wrap">細 [3/3.5]</td>
+  <td class="num">1.74</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0763 FT 1-4; line 3/3.5 under -&gt; lost</td>
+</tr><tr>
+  <td>552 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-19 15:37:28">12-19 15:37</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-19 16:40:00">FB0704<span class="sub2">開賽 12-19 16:40</span></td>
+  <td class="wrap">墨爾本城 對 墨爾本勝利</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.79</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB0704 FT 0-0; line 2.5 under -&gt; won</td>
+</tr><tr>
+  <td>545 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-18 22:40:08">12-18 22:40</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-19 01:30:00">FB0697<span class="sub2">開賽 12-19 01:30</span></td>
+  <td class="wrap">科特布斯 對 基爾</td>
+  <td class="wrap small">讓球：客 基爾 [-0.5/-1] @1.90</td>
+  <td class="wrap">主 科特布斯 [+0.5/+1]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+176</td>
+  <td class="num">+0.88</td>
+  <td class="wrap-wide small muted">score: HKJC FB0697 FT 1-0; line +0.5/+1 home -&gt; won</td>
+</tr><tr>
+  <td>537 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-17 23:24:54">12-17 23:24</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-18 04:00:00">FB0659<span class="sub2">開賽 12-18 04:00</span></td>
+  <td class="wrap">彭拿典奈高斯 對 白禮頓</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.76</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.94</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+188</td>
+  <td class="num">+0.94</td>
+  <td class="wrap-wide small muted">score: HKJC FB0659 FT 1-1; line 2.5/3 under -&gt; won</td>
+</tr><tr>
+  <td>530 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-16 20:18:24">12-16 20:18</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-16 22:45:00">FB0638<span class="sub2">開賽 12-16 22:45</span></td>
+  <td class="wrap">艾沙比 對 尼奧姆SC</td>
+  <td class="wrap small">讓球：主 艾沙比 [0/-0.5] @2.00</td>
+  <td class="wrap">客 尼奧姆SC [0/+0.5]</td>
+  <td class="num">1.77</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0638 FT 4-2; line 0/+0.5 away -&gt; lost</td>
+</tr><tr>
+  <td>529 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-16 16:15:59">12-16 16:15</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-16 18:00:00">FB0603<span class="sub2">開賽 12-16 18:00</span></td>
+  <td class="wrap">鹿島鹿角 對 町田澤維亞</td>
+  <td class="wrap small">讓球：客 町田澤維亞 [0] @1.79</td>
+  <td class="wrap">主 鹿島鹿角 [0]</td>
+  <td class="num">2.00</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+200</td>
+  <td class="num">+1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0603 FT 1-0; line 0 home -&gt; won</td>
+</tr><tr>
+  <td>528 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-16 16:15:59">12-16 16:15</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-16 18:00:00">FB0604<span class="sub2">開賽 12-16 18:00</span></td>
+  <td class="wrap">大阪飛腳 對 柏雷素爾</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.87</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.83</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+166</td>
+  <td class="num">+0.83</td>
+  <td class="wrap-wide small muted">score: HKJC FB0604 FT 1-0; line 2.5/3 under -&gt; won</td>
+</tr><tr>
+  <td>526 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-16 03:04:10">12-16 03:04</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-16 04:00:00">FB0597<span class="sub2">開賽 12-16 04:00</span></td>
+  <td class="wrap">博洛尼亞 對 巴勒莫FC</td>
+  <td class="wrap small">讓球：客 巴勒莫FC [+1] @1.91</td>
+  <td class="wrap">主 博洛尼亞 [-1]</td>
+  <td class="num">1.85</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0597 FT 1-1; line -1 home -&gt; lost</td>
+</tr><tr>
+  <td>519 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-15 22:38:16">12-15 22:38</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-16 04:00:00">FB0624<span class="sub2">開賽 12-16 04:00</span></td>
+  <td class="wrap">薩拉戈薩 對 巴塞隆拿</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.93</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.77</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0624 FT 0-3; corners 7-5 (total 12); line 10.5 under -&gt; lost</td>
+</tr><tr>
+  <td>502 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-13 18:16:29">12-13 18:16</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-13 20:30:00">FB0447<span class="sub2">開賽 12-13 20:30</span></td>
+  <td class="wrap">波琴 對 海登咸</td>
+  <td class="wrap small">讓球：主 波琴 [0/-0.5] @1.79</td>
+  <td class="wrap">客 海登咸 [0/+0.5]</td>
+  <td class="num">2.00</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0447 FT 4-2; line 0/+0.5 away -&gt; lost</td>
+</tr><tr>
+  <td>491 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-12 18:57:12">12-12 18:57</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-12 20:00:00">FB0448<span class="sub2">開賽 12-12 20:00</span></td>
+  <td class="wrap">基爾 對 漢諾威</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.75</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.95</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0448 FT 4-0; line 2.5/3 under -&gt; lost</td>
+</tr><tr>
+  <td>490 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-12 18:57:12">12-12 18:57</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-12 20:00:00">FB0394<span class="sub2">開賽 12-12 20:00</span></td>
+  <td class="wrap">哈化柏林 對 達斯泰特</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.84</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.86</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0394 FT 1-1; corners 10-3 (total 13); line 10.5 under -&gt; lost</td>
+</tr><tr>
+  <td>489 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-12 15:55:06">12-12 15:55</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-12 16:40:00">FB0504<span class="sub2">開賽 12-12 16:40</span></td>
+  <td class="wrap">墨爾本勝利 對 紐卡素噴射機</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.76</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.94</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0504 FT 2-1; corners 6-7 (total 13); line 10.5 under -&gt; lost</td>
+</tr><tr>
+  <td>488 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-12 15:55:06">12-12 15:55</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-12 16:40:00">FB0504<span class="sub2">開賽 12-12 16:40</span></td>
+  <td class="wrap">墨爾本勝利 對 紐卡素噴射機</td>
+  <td class="wrap small">入球大細：大 [3/3.5] @1.77</td>
+  <td class="wrap">細 [3/3.5]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+93</td>
+  <td class="num">+0.47</td>
+  <td class="wrap-wide small muted">score: HKJC FB0504 FT 2-1; line 3/3.5 under -&gt; half_won</td>
+</tr><tr>
+  <td>480 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-11 18:16:33">12-11 18:16</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-11 18:45:00">FB0501<span class="sub2">開賽 12-11 18:45</span></td>
+  <td class="wrap">珀斯光輝 對 墨爾本城</td>
+  <td class="wrap small">入球大細：細 [2.5/3] @1.86</td>
+  <td class="wrap">大 [2.5/3]</td>
+  <td class="num">1.84</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0501 FT 0-1; line 2.5/3 over -&gt; lost</td>
+</tr><tr>
+  <td>474 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-11 02:27:03">12-11 02:27</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-11 04:00:00">FB0307<span class="sub2">開賽 12-11 04:00</span></td>
+  <td class="wrap">利華古遜 對 比錫達斯</td>
+  <td class="wrap small">入球大細：大 [3.5] @1.75</td>
+  <td class="wrap">細 [3.5]</td>
+  <td class="num">1.95</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0307 FT 4-0; line 3.5 under -&gt; lost</td>
+</tr><tr>
+  <td>463 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-10 16:05:13">12-10 16:05</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-10 19:30:00">FB0358<span class="sub2">開賽 12-10 19:30</span></td>
+  <td class="wrap">獅城水手 對 萬隆</td>
+  <td class="wrap small">讓球：主 獅城水手 [0/-0.5] @1.87</td>
+  <td class="wrap">客 萬隆 [0/+0.5]</td>
+  <td class="num">1.85</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0358 FT 3-0; line 0/+0.5 away -&gt; lost</td>
+</tr><tr>
+  <td>455 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-09 20:08:29">12-09 20:08</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-09 21:45:00">FB0322<span class="sub2">開賽 12-09 21:45</span></td>
+  <td class="wrap">阿卡達 對 艾查捷拉</td>
+  <td class="wrap small">讓球：主 阿卡達 [0/+0.5] @1.92</td>
+  <td class="wrap">客 艾查捷拉 [0/-0.5]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+160</td>
+  <td class="num">+0.80</td>
+  <td class="wrap-wide small muted">score: HKJC FB0322 FT 1-2; line -0.5/0 away -&gt; won</td>
+</tr><tr>
+  <td>454 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-09 16:24:50">12-09 16:24</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-09 18:00:00">FB0288<span class="sub2">開賽 12-09 18:00</span></td>
+  <td class="wrap">神戶勝利船 對 清水心跳</td>
+  <td class="wrap small">讓球：客 清水心跳 [+0.5/+1] @2.07</td>
+  <td class="wrap">主 神戶勝利船 [-0.5/-1]</td>
+  <td class="num">1.72</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0288 FT 1-1; line -1/-0.5 home -&gt; lost</td>
+</tr><tr>
+  <td>453 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-09 16:24:50">12-09 16:24</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-09 18:00:00">FB0284<span class="sub2">開賽 12-09 18:00</span></td>
+  <td class="wrap">FC橫濱 對 FC東京</td>
+  <td class="wrap small">入球大細：細 [2.5/3] @1.88</td>
+  <td class="wrap">大 [2.5/3]</td>
+  <td class="num">1.82</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0284 FT 1-1; line 2.5/3 over -&gt; lost</td>
+</tr><tr>
+  <td>439 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-07 22:41:11">12-07 22:41</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-08 04:00:00">FB0176<span class="sub2">開賽 12-08 04:00</span></td>
+  <td class="wrap">西維爾 對 馬拉加</td>
+  <td class="wrap small">入球大細：細 [2.5/3] @1.78</td>
+  <td class="wrap">大 [2.5/3]</td>
+  <td class="num">1.92</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+184</td>
+  <td class="num">+0.92</td>
+  <td class="wrap-wide small muted">score: HKJC FB0176 FT 6-1; line 2.5/3 over -&gt; won</td>
+</tr><tr>
+  <td>438 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-07 22:41:11">12-07 22:41</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-08 03:45:00">FB0070<span class="sub2">開賽 12-08 03:45</span></td>
+  <td class="wrap">費倫天拿 對 卡利亞里</td>
+  <td class="wrap small">讓球：主 費倫天拿 [-0.5/-1] @1.87</td>
+  <td class="wrap">客 卡利亞里 [+0.5/+1]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0070 FT 3-1; line +0.5/+1 away -&gt; lost</td>
+</tr><tr>
+  <td>412 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-05 21:44:35">12-05 21:44</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-05 22:30:00">FB0089<span class="sub2">開賽 12-05 22:30</span></td>
+  <td class="wrap">柏林聯 對 漢堡</td>
+  <td class="wrap small">入球大細：細 [2.5] @1.94</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.76</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+152</td>
+  <td class="num">+0.76</td>
+  <td class="wrap-wide small muted">score: HKJC FB0089 FT 1-2; line 2.5 over -&gt; won</td>
+</tr><tr>
+  <td>411 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-05 21:44:35">12-05 21:44</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-05 22:30:00">FB0090<span class="sub2">開賽 12-05 22:30</span></td>
+  <td class="wrap">RB萊比錫 對 緬恩斯</td>
+  <td class="wrap small">入球大細：大 [3.5] @1.90</td>
+  <td class="wrap">細 [3.5]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB0090 FT 1-3; line 3.5 under -&gt; lost</td>
+</tr><tr>
+  <td>402 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-04 22:25:41">12-04 22:25</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-05 03:45:00">FB9997<span class="sub2">開賽 12-05 03:45</span></td>
+  <td class="wrap">博洛尼亞 對 羅馬</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.68</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">2.05</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+210</td>
+  <td class="num">+1.05</td>
+  <td class="wrap-wide small muted">score: HKJC FB9997 FT 1-0; line 2.5 under -&gt; won</td>
+</tr><tr>
+  <td>399 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-04 19:18:40">12-04 19:18</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-04 20:00:00">FB9999<span class="sub2">開賽 12-04 20:00</span></td>
+  <td class="wrap">羅勇 對 素可泰</td>
+  <td class="wrap small">讓球：客 素可泰 [0/+0.5] @1.98</td>
+  <td class="wrap">主 羅勇 [0/-0.5]</td>
+  <td class="num">1.79</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+158</td>
+  <td class="num">+0.79</td>
+  <td class="wrap-wide small muted">score: HKJC FB9999 FT 5-1; line -0.5/0 home -&gt; won</td>
+</tr><tr>
+  <td>386 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-03 15:50:23">12-03 15:50</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-03 18:00:00">FB9984<span class="sub2">開賽 12-03 18:00</span></td>
+  <td class="wrap">町田澤維亞 對 淡濱尼流浪</td>
+  <td class="wrap small">入球大細：細 [3.5/4] @1.82</td>
+  <td class="wrap">大 [3.5/4]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9984 FT 2-1; line 3.5/4 over -&gt; lost</td>
+</tr><tr>
+  <td>376 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-02 16:19:41">12-02 16:19</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-02 18:00:00">FB9956<span class="sub2">開賽 12-02 18:00</span></td>
+  <td class="wrap">FC首爾 對 墨爾本勝利</td>
+  <td class="wrap small">讓球：主 FC首爾 [-1] @1.85</td>
+  <td class="wrap">客 墨爾本勝利 [+1]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB9956 FT 2-2; line +1 away -&gt; won</td>
+</tr><tr>
+  <td>370 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-01 16:48:28">12-01 16:48</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-01 18:00:00">FB9859<span class="sub2">開賽 12-01 18:00</span></td>
+  <td class="wrap">柏雷素爾 對 河內公安</td>
+  <td class="wrap small">角球大細：大 [9.5] @1.89</td>
+  <td class="wrap">細 [9.5]</td>
+  <td class="num">1.81</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+162</td>
+  <td class="num">+0.81</td>
+  <td class="wrap-wide small muted">score: HKJC FB9859 FT 5-0; corners 5-0 (total 5); line 9.5 under -&gt; won</td>
+</tr><tr>
+  <td>369 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-12-01 16:48:28">12-01 16:48</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-12-01 18:00:00">FB9862<span class="sub2">開賽 12-01 18:00</span></td>
+  <td class="wrap">浦項制鐵 對 上海海港</td>
+  <td class="wrap small">讓球：主 浦項制鐵 [0/+0.5] @1.98</td>
+  <td class="wrap">客 上海海港 [0/-0.5]</td>
+  <td class="num">1.79</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9862 FT 2-1; line -0.5/0 away -&gt; lost</td>
+</tr><tr>
+  <td>357 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-28 18:41:20">11-28 18:41</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-28 20:00:00">FB9689<span class="sub2">開賽 11-28 20:00</span></td>
+  <td class="wrap">特雷斯登 對 聖保利</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.83</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.87</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_lost"><span class="status half_lost">輸半</span></td>
+  <td class="num neg">-100</td>
+  <td class="num">-0.50</td>
+  <td class="wrap-wide small muted">score: HKJC FB9689 FT 2-1; line 2.5/3 under -&gt; half_lost</td>
+</tr><tr>
+  <td>356 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-28 18:41:20">11-28 18:41</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-28 20:00:00">FB9685<span class="sub2">開賽 11-28 20:00</span></td>
+  <td class="wrap">基爾 對 凱沙羅頓</td>
+  <td class="wrap small">讓球：客 凱沙羅頓 [0/+0.5] @1.77</td>
+  <td class="wrap">主 基爾 [0/-0.5]</td>
+  <td class="num">2.03</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+206</td>
+  <td class="num">+1.03</td>
+  <td class="wrap-wide small muted">score: HKJC FB9685 FT 3-0; line -0.5/0 home -&gt; won</td>
+</tr><tr>
+  <td>351 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-28 00:27:41">11-28 00:27</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-28 04:00:00">FB9587<span class="sub2">開賽 11-28 04:00</span></td>
+  <td class="wrap">諾定咸森林 對 車路士</td>
+  <td class="wrap small">讓球：客 車路士 [0/+0.5] @1.75</td>
+  <td class="wrap">主 諾定咸森林 [0/-0.5]</td>
+  <td class="num">2.07</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+214</td>
+  <td class="num">+1.07</td>
+  <td class="wrap-wide small muted">score: HKJC FB9587 FT 3-2; line -0.5/0 home -&gt; won</td>
+</tr><tr>
+  <td>350 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-28 00:27:41">11-28 00:27</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-28 03:45:00">FB9592<span class="sub2">開賽 11-28 03:45</span></td>
+  <td class="wrap">比斯特 對 巴黎FC</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.77</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+186</td>
+  <td class="num">+0.93</td>
+  <td class="wrap-wide small muted">score: HKJC FB9592 FT 1-0; line 2.5 under -&gt; won</td>
+</tr><tr>
+  <td>347 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-27 22:47:24">11-27 22:47</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-28 01:30:00">FB9599<span class="sub2">開賽 11-28 01:30</span></td>
+  <td class="wrap">海登咸 對 紐倫堡</td>
+  <td class="wrap small">讓球：客 紐倫堡 [0/+0.5] @1.86</td>
+  <td class="wrap">主 海登咸 [0/-0.5]</td>
+  <td class="num">1.92</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+184</td>
+  <td class="num">+0.92</td>
+  <td class="wrap-wide small muted">score: HKJC FB9599 FT 3-1; line -0.5/0 home -&gt; won</td>
+</tr><tr>
+  <td>346 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-27 22:47:24">11-27 22:47</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-28 01:30:00">FB9613<span class="sub2">開賽 11-28 01:30</span></td>
+  <td class="wrap">波琴 對 達斯泰特</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.75</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.95</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+190</td>
+  <td class="num">+0.95</td>
+  <td class="wrap-wide small muted">score: HKJC FB9613 FT 2-0; line 2.5/3 under -&gt; won</td>
+</tr><tr>
+  <td>335 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-26 22:00:52">11-26 22:00</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-27 01:45:00">FB9539<span class="sub2">開賽 11-27 01:45</span></td>
+  <td class="wrap">薩格勒布戴拿模 對 利華古遜</td>
+  <td class="wrap small">讓球：客 利華古遜 [-1] @1.90</td>
+  <td class="wrap">主 薩格勒布戴拿模 [+1]</td>
+  <td class="num">1.86</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9539 FT 0-2; line +1 home -&gt; lost</td>
+</tr><tr>
+  <td>334 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-26 21:53:29">11-26 21:53</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-27 01:45:00">FB9528<span class="sub2">開賽 11-27 01:45</span></td>
+  <td class="wrap">奧林比亞高斯 對 AC米蘭</td>
+  <td class="wrap small">入球大細：細 [2.5] @1.95</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.75</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+150</td>
+  <td class="num">+0.75</td>
+  <td class="wrap-wide small muted">score: HKJC FB9528 FT 2-4; line 2.5 over -&gt; won</td>
+</tr><tr>
+  <td>326 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-25 22:38:00">11-25 22:38</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-26 04:00:00">FB9521<span class="sub2">開賽 11-26 04:00</span></td>
+  <td class="wrap">薩克達 對 費倫巴治</td>
+  <td class="wrap small">角球大細：細 [9.5] @1.82</td>
+  <td class="wrap">大 [9.5]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9521 FT 0-1; corners 3-5 (total 8); line 9.5 over -&gt; lost</td>
+</tr><tr>
+  <td>325 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-25 22:38:00">11-25 22:38</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-26 04:00:00">FB9463<span class="sub2">開賽 11-26 04:00</span></td>
+  <td class="wrap">布魯日 對 利物浦</td>
+  <td class="wrap small">讓球：主 布魯日 [+1] @1.89</td>
+  <td class="wrap">客 利物浦 [-1]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB9463 FT 0-3; line -1 away -&gt; won</td>
+</tr><tr>
+  <td>324 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-25 22:38:00">11-25 22:38</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-26 04:00:00">FB9469<span class="sub2">開賽 11-26 04:00</span></td>
+  <td class="wrap">馬德里體育會 對 維京</td>
+  <td class="wrap small">入球大細：大 [3.5/4] @1.71</td>
+  <td class="wrap">細 [3.5/4]</td>
+  <td class="num">2.01</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+202</td>
+  <td class="num">+1.01</td>
+  <td class="wrap-wide small muted">score: HKJC FB9469 FT 2-0; line 3.5/4 under -&gt; won</td>
+</tr><tr>
+  <td>314 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-25 16:05:39">11-25 16:05</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-25 18:00:00">FB9487<span class="sub2">開賽 11-25 18:00</span></td>
+  <td class="wrap">FC東京 對 廣島三箭</td>
+  <td class="wrap small">入球大細：細 [2.5] @1.88</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.82</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+164</td>
+  <td class="num">+0.82</td>
+  <td class="wrap-wide small muted">score: HKJC FB9487 FT 2-2; line 2.5 over -&gt; won</td>
+</tr><tr>
+  <td>304 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-24 22:48:48">11-24 22:48</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-25 04:00:00">FB9444<span class="sub2">開賽 11-25 04:00</span></td>
+  <td class="wrap">科木 對 AEK雅典</td>
+  <td class="wrap small">讓球：主 科木 [-1.5/-2] @1.89</td>
+  <td class="wrap">客 AEK雅典 [+1.5/+2]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB9444 FT 1-0; line +1.5/+2 away -&gt; won</td>
+</tr><tr>
+  <td>303 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-24 22:48:48">11-24 22:48</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-25 04:00:00">FB9449<span class="sub2">開賽 11-25 04:00</span></td>
+  <td class="wrap">阿仙奴 對 多蒙特</td>
+  <td class="wrap small">讓球：客 多蒙特 [+1/+1.5] @1.83</td>
+  <td class="wrap">主 阿仙奴 [-1/-1.5]</td>
+  <td class="num">1.97</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9449 FT 1-1; line -1.5/-1 home -&gt; lost</td>
+</tr><tr>
+  <td>302 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-24 22:48:48">11-24 22:48</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-25 04:00:00">FB9447<span class="sub2">開賽 11-25 04:00</span></td>
+  <td class="wrap">曼城 對 拿玻里</td>
+  <td class="wrap small">入球大細：細 [3.5/4] @1.90</td>
+  <td class="wrap">大 [3.5/4]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+80</td>
+  <td class="num">+0.40</td>
+  <td class="wrap-wide small muted">score: HKJC FB9447 FT 2-2; line 3.5/4 over -&gt; half_won</td>
+</tr><tr>
+  <td>297 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-24 20:01:05">11-24 20:01</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-24 20:15:00">FB9453<span class="sub2">開賽 11-24 20:15</span></td>
+  <td class="wrap">河內公安 對 神戶勝利船</td>
+  <td class="wrap small">讓球：客 神戶勝利船 [-0.5/-1] @1.80</td>
+  <td class="wrap">主 河內公安 [+0.5/+1]</td>
+  <td class="num">1.97</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+194</td>
+  <td class="num">+0.97</td>
+  <td class="wrap-wide small muted">score: HKJC FB9453 FT 3-1; line +0.5/+1 home -&gt; won</td>
+</tr><tr>
+  <td>296 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-24 15:21:35">11-24 15:21</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-24 15:45:00">FB9461<span class="sub2">開賽 11-24 15:45</span></td>
+  <td class="wrap">紐卡素噴射機 對 柏雷素爾</td>
+  <td class="wrap small">讓球：客 柏雷素爾 [-2] @1.85</td>
+  <td class="wrap">主 紐卡素噴射機 [+2]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB9461 FT 1-2; line +2 home -&gt; won</td>
+</tr><tr>
+  <td>294 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-23 23:20:35">11-23 23:20</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-24 04:00:00">FB9247<span class="sub2">開賽 11-24 04:00</span></td>
+  <td class="wrap">利雲特 對 艾爾切</td>
+  <td class="wrap small">讓球：主 利雲特 [0/-0.5] @1.87</td>
+  <td class="wrap">客 艾爾切 [0/+0.5]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+93</td>
+  <td class="num">+0.47</td>
+  <td class="wrap-wide small muted">score: HKJC FB9247 FT 1-1; line 0/+0.5 away -&gt; half_won</td>
+</tr><tr>
+  <td>293 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-23 23:20:35">11-23 23:20</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-24 04:00:00">FB8907<span class="sub2">開賽 11-24 04:00</span></td>
+  <td class="wrap">賓福特 對 愛華頓</td>
+  <td class="wrap small">入球大細：細 [2.5] @2.01</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.71</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+142</td>
+  <td class="num">+0.71</td>
+  <td class="wrap-wide small muted">score: HKJC FB8907 FT 4-0; line 2.5 over -&gt; won</td>
+</tr><tr>
+  <td>288 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-23 00:06:32">11-23 00:06</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-23 00:30:00">FB8898<span class="sub2">開賽 11-23 00:30</span></td>
+  <td class="wrap">利物浦 對 曼聯</td>
+  <td class="wrap small">讓球：主 利物浦 [-0.5/-1] @1.94</td>
+  <td class="wrap">客 曼聯 [+0.5/+1]</td>
+  <td class="num">1.86</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8898 FT 4-0; line +0.5/+1 away -&gt; lost</td>
+</tr><tr>
+  <td>285 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-22 21:20:10">11-22 21:20</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-22 22:00:00">FB9228<span class="sub2">開賽 11-22 22:00</span></td>
+  <td class="wrap">博洛尼亞 對 烏甸尼斯</td>
+  <td class="wrap small">讓球：客 烏甸尼斯 [+0.5/+1] @1.92</td>
+  <td class="wrap">主 博洛尼亞 [-0.5/-1]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9228 FT 1-1; line -1/-0.5 home -&gt; lost</td>
+</tr><tr>
+  <td>272 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-21 00:07:55">11-21 00:07</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-21 03:30:00">FB9161<span class="sub2">開賽 11-21 03:30</span></td>
+  <td class="wrap">拜仁慕尼黑 對 科隆</td>
+  <td class="wrap small">入球大細：大 [4.5] @1.82</td>
+  <td class="wrap">細 [4.5]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+176</td>
+  <td class="num">+0.88</td>
+  <td class="wrap-wide small muted">score: HKJC FB9161 FT 1-1; line 4.5 under -&gt; won</td>
+</tr><tr>
+  <td>267 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-20 17:20:02">11-20 17:20</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-20 18:00:00">FB9166<span class="sub2">開賽 11-20 18:00</span></td>
+  <td class="wrap">鹿島鹿角 對 清水心跳</td>
+  <td class="wrap small">入球大細：細 [2.5] @1.86</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.84</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9166 FT 1-1; line 2.5 over -&gt; lost</td>
+</tr><tr>
+  <td>266 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-20 15:26:44">11-20 15:26</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-20 16:40:00">FB9162<span class="sub2">開賽 11-20 16:40</span></td>
+  <td class="wrap">西悉尼流浪者 對 阿德萊德聯</td>
+  <td class="wrap small">讓球：主 西悉尼流浪者 [-1] @1.87</td>
+  <td class="wrap">客 阿德萊德聯 [+1]</td>
+  <td class="num">1.89</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9162 FT 4-2; line +1 away -&gt; lost</td>
+</tr><tr>
+  <td>259 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-19 23:10:56">11-19 23:10</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-19 23:25:00">FB9140<span class="sub2">開賽 11-19 23:25</span></td>
+  <td class="wrap">艾阿恩 對 艾迪哈夫拉</td>
+  <td class="wrap small">入球大細：細 [3.5/4] @1.90</td>
+  <td class="wrap">大 [3.5/4]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9140 FT 2-1; line 3.5/4 over -&gt; lost</td>
+</tr><tr>
+  <td>252 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-18 16:41:12">11-18 16:41</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-18 17:30:00">FB9100<span class="sub2">開賽 11-18 17:30</span></td>
+  <td class="wrap">大阪櫻花女足 對 浦和紅鑽女足</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.76</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">1.94</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9100 FT 2-2; line 2.5 under -&gt; lost</td>
+</tr><tr>
+  <td>248 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-17 22:10:23">11-17 22:10</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-17 23:30:00">FB9119<span class="sub2">開賽 11-17 23:30</span></td>
+  <td class="wrap">摩洛哥U23 對 埃塞俄比亞U23</td>
+  <td class="wrap small">入球大細：細 [2.5] @2.19</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.60</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+120</td>
+  <td class="num">+0.60</td>
+  <td class="wrap-wide small muted">score: HKJC FB9119 FT 5-3; line 2.5 over -&gt; won</td>
+</tr><tr>
+  <td>247 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-17 16:07:00">11-17 16:07</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-17 18:00:00">FB9069<span class="sub2">開賽 11-17 18:00</span></td>
+  <td class="wrap">新加坡 對 巴西</td>
+  <td class="wrap small">入球大細：大 [5.5/6] @1.83</td>
+  <td class="wrap">細 [5.5/6]</td>
+  <td class="num">1.87</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB9069 FT 0-7; line 5.5/6 under -&gt; lost</td>
+</tr><tr>
+  <td>239 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-16 18:02:07">11-16 18:02</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-16 21:00:00">FB9030<span class="sub2">開賽 11-16 21:00</span></td>
+  <td class="wrap">蘇丹 對 塞內加爾</td>
+  <td class="wrap small">讓球：客 塞內加爾 [-1.5/-2] @1.89</td>
+  <td class="wrap">主 蘇丹 [+1.5/+2]</td>
+  <td class="num">1.83</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_lost"><span class="status half_lost">輸半</span></td>
+  <td class="num neg">-100</td>
+  <td class="num">-0.50</td>
+  <td class="wrap-wide small muted">score: HKJC FB9030 FT 2-4; line +1.5/+2 home -&gt; half_lost</td>
+</tr><tr>
+  <td>238 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-16 18:02:07">11-16 18:02</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-16 21:00:00">FB9029<span class="sub2">開賽 11-16 21:00</span></td>
+  <td class="wrap">納米比亞 對 喀麥隆</td>
+  <td class="wrap small">讓球：主 納米比亞 [+1/+1.5] @1.81</td>
+  <td class="wrap">客 喀麥隆 [-1/-1.5]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB9029 FT 0-3; line -1.5/-1 away -&gt; won</td>
+</tr><tr>
+  <td>230 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-16 00:14:17">11-16 00:14</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-16 03:45:00">FB8959<span class="sub2">開賽 11-16 03:45</span></td>
+  <td class="wrap">法國 對 土耳其</td>
+  <td class="wrap small">角球大細：大 [9.5] @1.92</td>
+  <td class="wrap">細 [9.5]</td>
+  <td class="num">1.78</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8959 FT 2-1; corners 8-5 (total 13); line 9.5 under -&gt; lost</td>
+</tr><tr>
+  <td>228 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-15 21:10:20">11-15 21:10</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-15 22:00:00">FB8952<span class="sub2">開賽 11-15 22:00</span></td>
+  <td class="wrap">塞浦路斯 對 黑山</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.73</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">1.98</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8952 FT 1-4; line 2.5 under -&gt; lost</td>
+</tr><tr>
+  <td>227 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-15 21:10:20">11-15 21:10</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-15 22:00:00">FB8956<span class="sub2">開賽 11-15 22:00</span></td>
+  <td class="wrap">拉脫維亞 對 阿美尼亞</td>
+  <td class="wrap small">讓球：客 阿美尼亞 [0/-0.5] @2.05</td>
+  <td class="wrap">主 拉脫維亞 [0/+0.5]</td>
+  <td class="num">1.74</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+74</td>
+  <td class="num">+0.37</td>
+  <td class="wrap-wide small muted">score: HKJC FB8956 FT 0-0; line 0/+0.5 home -&gt; half_won</td>
+</tr><tr>
+  <td>226 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-15 17:36:25">11-15 17:36</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-15 19:00:00">FB9002<span class="sub2">開賽 11-15 19:00</span></td>
+  <td class="wrap">馬德里CFF女足 對 洛格羅尼奧女足</td>
+  <td class="wrap small">讓球：主 馬德里CFF女足 [0] @1.76</td>
+  <td class="wrap">客 洛格羅尼奧女足 [0]</td>
+  <td class="num">1.94</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+188</td>
+  <td class="num">+0.94</td>
+  <td class="wrap-wide small muted">score: HKJC FB9002 FT 2-3; line 0 away -&gt; won</td>
+</tr><tr>
+  <td>223 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-15 01:44:57">11-15 01:44</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-15 03:45:00">FB8868<span class="sub2">開賽 11-15 03:45</span></td>
+  <td class="wrap">奧地利 對 愛爾蘭</td>
+  <td class="wrap small">讓球：主 奧地利 [-1] @1.91</td>
+  <td class="wrap">客 愛爾蘭 [+1]</td>
+  <td class="num">1.85</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="push"><span class="status push">走盤</span></td>
+  <td class="num ">+0</td>
+  <td class="num">+0.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8868 FT 1-0; line +1 away -&gt; push</td>
+</tr><tr>
+  <td>200 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-13 01:56:22">11-13 01:56</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-13 03:45:00">FB8692<span class="sub2">開賽 11-13 03:45</span></td>
+  <td class="wrap">英格蘭 對 克羅地亞</td>
+  <td class="wrap small">入球大細：大 [3/3.5] @1.78</td>
+  <td class="wrap">細 [3/3.5]</td>
+  <td class="num">1.92</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+92</td>
+  <td class="num">+0.46</td>
+  <td class="wrap-wide small muted">score: HKJC FB8692 FT 2-1; line 3/3.5 under -&gt; half_won</td>
+</tr><tr>
+  <td>191 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-12 19:55:54">11-12 19:55</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-12 21:00:00">FB8767<span class="sub2">開賽 11-12 21:00</span></td>
+  <td class="wrap">蘇格蘭U21 對 烏克蘭U21</td>
+  <td class="wrap small">入球大細：細 [2.5/3] @1.79</td>
+  <td class="wrap">大 [2.5/3]</td>
+  <td class="num">1.91</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+182</td>
+  <td class="num">+0.91</td>
+  <td class="wrap-wide small muted">score: HKJC FB8767 FT 4-0; line 2.5/3 over -&gt; won</td>
+</tr><tr>
+  <td>190 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-12 19:55:54">11-12 19:55</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-12 21:00:00">FB8730<span class="sub2">開賽 11-12 21:00</span></td>
+  <td class="wrap">冰島U21 對 希臘U21</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.68</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">2.05</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+210</td>
+  <td class="num">+1.05</td>
+  <td class="wrap-wide small muted">score: HKJC FB8730 FT 1-1; line 2.5 under -&gt; won</td>
+</tr><tr>
+  <td>188 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-12 00:11:59">11-12 00:11</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-12 03:00:00">FB8707<span class="sub2">開賽 11-12 03:00</span></td>
+  <td class="wrap">班士利 對 奧咸</td>
+  <td class="wrap small">入球大細：大 [3.5/4] @1.81</td>
+  <td class="wrap">細 [3.5/4]</td>
+  <td class="num">1.89</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8707 FT 5-2; line 3.5/4 under -&gt; lost</td>
+</tr><tr>
+  <td>174 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-10 17:22:50">11-10 17:22</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-10 20:00:00">FB8726<span class="sub2">開賽 11-10 20:00</span></td>
+  <td class="wrap">越南U23 對 泰國U23</td>
+  <td class="wrap small">入球大細：細 [2.5] @1.80</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.90</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+180</td>
+  <td class="num">+0.90</td>
+  <td class="wrap-wide small muted">score: HKJC FB8726 FT 3-0; line 2.5 over -&gt; won</td>
+</tr><tr>
+  <td>170 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-09 22:51:48">11-09 22:51</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-10 03:30:00">FB8616<span class="sub2">開賽 11-10 03:30</span></td>
+  <td class="wrap">沙巴度爾 對 皇家蘇斯達B隊</td>
+  <td class="wrap small">角球大細：細 [9.5] @1.83</td>
+  <td class="wrap">大 [9.5]</td>
+  <td class="num">1.87</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8616 FT 0-0; corners 5-3 (total 8); line 9.5 over -&gt; lost</td>
+</tr><tr>
+  <td>163 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-07 18:39:57">11-07 18:39</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-07 20:00:00">FB8516<span class="sub2">開賽 11-07 20:00</span></td>
+  <td class="wrap">紐倫堡 對 達斯泰特</td>
+  <td class="wrap small">入球大細：大 [3/3.5] @1.87</td>
+  <td class="wrap">細 [3/3.5]</td>
+  <td class="num">1.83</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+166</td>
+  <td class="num">+0.83</td>
+  <td class="wrap-wide small muted">score: HKJC FB8516 FT 2-0; line 3/3.5 under -&gt; won</td>
+</tr><tr>
+  <td>162 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-07 16:09:08">11-07 16:09</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-07 16:40:00">FB8447<span class="sub2">開賽 11-07 16:40</span></td>
+  <td class="wrap">墨爾本城 對 西悉尼流浪者</td>
+  <td class="wrap small">入球大細：細 [2.5/3] @1.95</td>
+  <td class="wrap">大 [2.5/3]</td>
+  <td class="num">1.75</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_won"><span class="status half_won">贏半</span></td>
+  <td class="num pos">+75</td>
+  <td class="num">+0.38</td>
+  <td class="wrap-wide small muted">score: HKJC FB8447 FT 2-1; line 2.5/3 over -&gt; half_won</td>
+</tr><tr>
+  <td>158 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-06 23:19:40">11-06 23:19</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-07 04:00:00">FB8363<span class="sub2">開賽 11-07 04:00</span></td>
+  <td class="wrap">愛華頓 對 高雲地利</td>
+  <td class="wrap small">讓球：主 愛華頓 [-0.5/-1] @1.76</td>
+  <td class="wrap">客 高雲地利 [+0.5/+1]</td>
+  <td class="num">2.06</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8363 FT 3-1; line +0.5/+1 away -&gt; lost</td>
+</tr><tr>
+  <td>157 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-06 23:19:40">11-06 23:19</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-07 03:45:00">FB8402<span class="sub2">開賽 11-07 03:45</span></td>
+  <td class="wrap">威尼斯 對 烏甸尼斯</td>
+  <td class="wrap small">讓球：客 烏甸尼斯 [0/+0.5] @1.85</td>
+  <td class="wrap">主 威尼斯 [0/-0.5]</td>
+  <td class="num">1.95</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+190</td>
+  <td class="num">+0.95</td>
+  <td class="wrap-wide small muted">score: HKJC FB8402 FT 2-1; line -0.5/0 home -&gt; won</td>
+</tr><tr>
+  <td>148 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-05 22:43:53">11-05 22:43</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-06 01:45:00">FB8322<span class="sub2">開賽 11-06 01:45</span></td>
+  <td class="wrap">水晶宮 對 賀芬咸</td>
+  <td class="wrap small">讓球：客 賀芬咸 [+0.5/+1] @1.92</td>
+  <td class="wrap">主 水晶宮 [-0.5/-1]</td>
+  <td class="num">1.86</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8322 FT 1-1; line -1/-0.5 home -&gt; lost</td>
+</tr><tr>
+  <td>147 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-05 22:43:53">11-05 22:43</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-06 01:45:00">FB8321<span class="sub2">開賽 11-06 01:45</span></td>
+  <td class="wrap">AC米蘭 對 費倫斯華路士</td>
+  <td class="wrap small">入球大細：細 [3/3.5] @1.91</td>
+  <td class="wrap">大 [3/3.5]</td>
+  <td class="num">1.79</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8321 FT 0-2; line 3/3.5 over -&gt; lost</td>
+</tr><tr>
+  <td>146 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-05 22:43:53">11-05 22:43</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-06 01:45:00">FB8320<span class="sub2">開賽 11-06 01:45</span></td>
+  <td class="wrap">皇家蘇斯達 對 里昂</td>
+  <td class="wrap small">讓球：主 皇家蘇斯達 [-1] @1.89</td>
+  <td class="wrap">客 里昂 [+1]</td>
+  <td class="num">1.89</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+178</td>
+  <td class="num">+0.89</td>
+  <td class="wrap-wide small muted">score: HKJC FB8320 FT 1-1; line +1 away -&gt; won</td>
+</tr><tr>
+  <td>142 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-05 00:16:51">11-05 00:16</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-05 04:00:00">FB8290<span class="sub2">開賽 11-05 04:00</span></td>
+  <td class="wrap">多蒙特 對 貝迪斯</td>
+  <td class="wrap small">入球大細：細 [3/3.5] @1.89</td>
+  <td class="wrap">大 [3/3.5]</td>
+  <td class="num">1.81</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_lost"><span class="status half_lost">輸半</span></td>
+  <td class="num neg">-100</td>
+  <td class="num">-0.50</td>
+  <td class="wrap-wide small muted">score: HKJC FB8290 FT 2-1; line 3/3.5 over -&gt; half_lost</td>
+</tr><tr>
+  <td>141 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-05 00:16:51">11-05 00:16</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-05 04:00:00">FB8291<span class="sub2">開賽 11-05 04:00</span></td>
+  <td class="wrap">RB萊比錫 對 曼城</td>
+  <td class="wrap small">入球大細：大 [3.5/4] @1.77</td>
+  <td class="wrap">細 [3.5/4]</td>
+  <td class="num">1.93</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8291 FT 2-3; line 3.5/4 under -&gt; lost</td>
+</tr><tr>
+  <td>137 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-04 21:00:04">11-04 21:00</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-04 21:45:00">FB8337<span class="sub2">開賽 11-04 21:45</span></td>
+  <td class="wrap">阿卡達 對 高爾高赫</td>
+  <td class="wrap small">角球大細：細 [9.5] @1.63</td>
+  <td class="wrap">大 [9.5]</td>
+  <td class="num">2.13</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+226</td>
+  <td class="num">+1.13</td>
+  <td class="wrap-wide small muted">score: HKJC FB8337 FT 1-0; corners 8-4 (total 12); line 9.5 over -&gt; won</td>
+</tr><tr>
+  <td>125 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-03 17:35:04">11-03 17:35</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-03 18:00:00">FB8249<span class="sub2">開賽 11-03 18:00</span></td>
+  <td class="wrap">神戶勝利船 對 拉查布里</td>
+  <td class="wrap small">讓球：客 拉查布里 [+1.5/+2] @1.92</td>
+  <td class="wrap">主 神戶勝利船 [-1.5/-2]</td>
+  <td class="num">1.84</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8249 FT 3-2; line -2/-1.5 home -&gt; lost</td>
+</tr><tr>
+  <td>121 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-02 20:04:19">11-02 20:04</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-03 04:00:00">FB8124<span class="sub2">開賽 11-03 04:00</span></td>
+  <td class="wrap">拉科魯尼亞 對 奧沙辛拿</td>
+  <td class="wrap small">讓球：主 拉科魯尼亞 [0/-0.5] @1.80</td>
+  <td class="wrap">客 奧沙辛拿 [0/+0.5]</td>
+  <td class="num">2.01</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8124 FT 2-1; line 0/+0.5 away -&gt; lost</td>
+</tr><tr>
+  <td>120 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-02 20:04:19">11-02 20:04</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-03 04:00:00">FB8074<span class="sub2">開賽 11-03 04:00</span></td>
+  <td class="wrap">紐卡素 對 愛華頓</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.85</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.85</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+170</td>
+  <td class="num">+0.85</td>
+  <td class="wrap-wide small muted">score: HKJC FB8074 FT 0-1; corners 4-5 (total 9); line 10.5 under -&gt; won</td>
+</tr><tr>
+  <td>119 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-02 20:04:19">11-02 20:04</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-03 03:45:00">FB7998<span class="sub2">開賽 11-03 03:45</span></td>
+  <td class="wrap">羅連安特 對 比斯特</td>
+  <td class="wrap small">讓球：客 比斯特 [0/+0.5] @1.79</td>
+  <td class="wrap">主 羅連安特 [0/-0.5]</td>
+  <td class="num">2.02</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB7998 FT 0-2; line -0.5/0 home -&gt; lost</td>
+</tr><tr>
+  <td>118 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-02 17:10:46">11-02 17:10</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-02 20:00:00">FB8213<span class="sub2">開賽 11-02 20:00</span></td>
+  <td class="wrap">春武里 對 巴吞聯</td>
+  <td class="wrap small">角球大細：大 [9.5] @1.84</td>
+  <td class="wrap">細 [9.5]</td>
+  <td class="num">1.86</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+172</td>
+  <td class="num">+0.86</td>
+  <td class="wrap-wide small muted">score: HKJC FB8213 FT 1-0; corners 5-3 (total 8); line 9.5 under -&gt; won</td>
+</tr><tr>
+  <td>117 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-02 17:10:46">11-02 17:10</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-02 20:00:00">FB8213<span class="sub2">開賽 11-02 20:00</span></td>
+  <td class="wrap">春武里 對 巴吞聯</td>
+  <td class="wrap small">入球大細：細 [2.5] @2.01</td>
+  <td class="wrap">大 [2.5]</td>
+  <td class="num">1.71</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8213 FT 1-0; line 2.5 over -&gt; lost</td>
+</tr><tr>
+  <td>110 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-01 19:29:57">11-01 19:29</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-01 20:30:00">FB8039<span class="sub2">開賽 11-01 20:30</span></td>
+  <td class="wrap">聖保利 對 紐倫堡</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.75</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.95</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8039 FT 1-3; line 2.5/3 under -&gt; lost</td>
+</tr><tr>
+  <td>109 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-01 19:29:57">11-01 19:29</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-01 20:30:00">FB8028<span class="sub2">開賽 11-01 20:30</span></td>
+  <td class="wrap">漢諾威 對 特雷斯登</td>
+  <td class="wrap small">讓球：主 漢諾威 [0/-0.5] @1.77</td>
+  <td class="wrap">客 特雷斯登 [0/+0.5]</td>
+  <td class="num">2.03</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8028 FT 2-1; line 0/+0.5 away -&gt; lost</td>
+</tr><tr>
+  <td>104 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-11-01 01:08:22">11-01 01:08</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-11-01 01:30:00">FB7986<span class="sub2">開賽 11-01 01:30</span></td>
+  <td class="wrap">熱刺 對 水晶宮</td>
+  <td class="wrap small">讓球：客 水晶宮 [+0.5/+1] @2.04</td>
+  <td class="wrap">主 熱刺 [-0.5/-1]</td>
+  <td class="num">1.77</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+154</td>
+  <td class="num">+0.77</td>
+  <td class="wrap-wide small muted">score: HKJC FB7986 FT 2-0; line -1/-0.5 home -&gt; won</td>
+</tr><tr>
+  <td>97 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-31 21:48:26">10-31 21:48</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-31 22:30:00">FB8020<span class="sub2">開賽 10-31 22:30</span></td>
+  <td class="wrap">利華古遜 對 史特加</td>
+  <td class="wrap small">入球大細：大 [3.5/4] @1.82</td>
+  <td class="wrap">細 [3.5/4]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB8020 FT 2-4; line 3.5/4 under -&gt; lost</td>
+</tr><tr>
+  <td>93 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-31 17:39:42">10-31 17:39</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-31 20:00:00">FB7978<span class="sub2">開賽 10-31 20:00</span></td>
+  <td class="wrap">凱沙羅頓 對 哈化柏林</td>
+  <td class="wrap small">角球大細：大 [10.5] @1.85</td>
+  <td class="wrap">細 [10.5]</td>
+  <td class="num">1.85</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+170</td>
+  <td class="num">+0.85</td>
+  <td class="wrap-wide small muted">score: HKJC FB7978 FT 0-3; corners 3-3 (total 6); line 10.5 under -&gt; won</td>
+</tr><tr>
+  <td>87 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-30 15:53:16">10-30 15:53</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-30 16:30:00">FB7958<span class="sub2">開賽 10-30 16:30</span></td>
+  <td class="wrap">悉尼奧林匹克 對 馬可尼駿馬</td>
+  <td class="wrap small">讓球：客 馬可尼駿馬 [0/-0.5] @1.81</td>
+  <td class="wrap">主 悉尼奧林匹克 [0/+0.5]</td>
+  <td class="num">1.96</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+192</td>
+  <td class="num">+0.96</td>
+  <td class="wrap-wide small muted">score: HKJC FB7958 FT 3-2; line 0/+0.5 home -&gt; won</td>
+</tr><tr>
+  <td>83 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-29 22:41:47">10-29 22:41</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-30 01:30:00">FB7858<span class="sub2">開賽 10-30 01:30</span></td>
+  <td class="wrap">費辛隆尼 對 萊切</td>
+  <td class="wrap small">讓球：主 費辛隆尼 [-0.5/-1] @1.77</td>
+  <td class="wrap">客 萊切 [+0.5/+1]</td>
+  <td class="num">2.04</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB7858 FT 5-1; line +0.5/+1 away -&gt; lost</td>
+</tr><tr>
+  <td>76 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-28 16:05:58">10-28 16:05</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-28 18:00:00">FB7777<span class="sub2">開賽 10-28 18:00</span></td>
+  <td class="wrap">大阪飛腳 對 武里南聯</td>
+  <td class="wrap small">讓球：主 大阪飛腳 [-1] @1.97</td>
+  <td class="wrap">客 武里南聯 [+1]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+160</td>
+  <td class="num">+0.80</td>
+  <td class="wrap-wide small muted">score: HKJC FB7777 FT 1-1; line +1 away -&gt; won</td>
+</tr><tr>
+  <td>69 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-27 22:23:23">10-27 22:23</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-28 01:00:00">FB7761<span class="sub2">開賽 10-28 01:00</span></td>
+  <td class="wrap">漢堡 對 法蘭克福</td>
+  <td class="wrap small">入球大細：細 [3/3.5] @1.90</td>
+  <td class="wrap">大 [3/3.5]</td>
+  <td class="num">1.80</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+160</td>
+  <td class="num">+0.80</td>
+  <td class="wrap-wide small muted">score: HKJC FB7761 FT 1-3; line 3/3.5 over -&gt; won</td>
+</tr><tr>
+  <td>68 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-27 22:23:23">10-27 22:23</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-28 01:00:00">FB7810<span class="sub2">開賽 10-28 01:00</span></td>
+  <td class="wrap">艾遜 對 RB萊比錫</td>
+  <td class="wrap small">入球大細：大 [3.5/4] @1.78</td>
+  <td class="wrap">細 [3.5/4]</td>
+  <td class="num">1.92</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+184</td>
+  <td class="num">+0.92</td>
+  <td class="wrap-wide small muted">score: HKJC FB7810 FT 1-2; line 3.5/4 under -&gt; won</td>
+</tr><tr>
+  <td>64 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-27 19:17:45">10-27 19:17</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-27 20:15:00">FB7744<span class="sub2">開賽 10-27 20:15</span></td>
+  <td class="wrap">拉查布里 對 柏雷素爾</td>
+  <td class="wrap small">入球大細：大 [3/3.5] @1.83</td>
+  <td class="wrap">細 [3/3.5]</td>
+  <td class="num">1.87</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+174</td>
+  <td class="num">+0.87</td>
+  <td class="wrap-wide small muted">score: HKJC FB7744 FT 0-0; line 3/3.5 under -&gt; won</td>
+</tr><tr>
+  <td>63 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-27 17:43:47">10-27 17:43</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-27 18:00:00">FB7745<span class="sub2">開賽 10-27 18:00</span></td>
+  <td class="wrap">大田市民 對 神戶勝利船</td>
+  <td class="wrap small">讓球：主 大田市民 [0/-0.5] @1.98</td>
+  <td class="wrap">客 神戶勝利船 [0/+0.5]</td>
+  <td class="num">1.79</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+158</td>
+  <td class="num">+0.79</td>
+  <td class="wrap-wide small muted">score: HKJC FB7745 FT 0-1; line 0/+0.5 away -&gt; won</td>
+</tr><tr>
+  <td>61 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-27 15:58:39">10-27 15:58</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-27 18:00:00">FB7742<span class="sub2">開賽 10-27 18:00</span></td>
+  <td class="wrap">京都不死鳥 對 紐卡素噴射機</td>
+  <td class="wrap small">讓球：主 京都不死鳥 [-1/-1.5] @1.84</td>
+  <td class="wrap">客 紐卡素噴射機 [+1/+1.5]</td>
+  <td class="num">1.92</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB7742 FT 5-2; line +1/+1.5 away -&gt; lost</td>
+</tr><tr>
+  <td>51 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-25 18:27:54">10-25 18:27</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-25 19:15:00">FB7491<span class="sub2">開賽 10-25 19:15</span></td>
+  <td class="wrap">幸運薛達 對 精英隊</td>
+  <td class="wrap small">讓球：主 幸運薛達 [0] @1.77</td>
+  <td class="wrap">客 精英隊 [0]</td>
+  <td class="num">2.03</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB7491 FT 1-0; line 0 away -&gt; lost</td>
+</tr><tr>
+  <td>46 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-24 16:08:26">10-24 16:08</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-24 16:40:00">FB7432<span class="sub2">開賽 10-24 16:40</span></td>
+  <td class="wrap">墨爾本勝利 對 墨爾本城</td>
+  <td class="wrap small">入球大細：細 [2.5/3] @1.92</td>
+  <td class="wrap">大 [2.5/3]</td>
+  <td class="num">1.78</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB7432 FT 1-1; line 2.5/3 over -&gt; lost</td>
+</tr><tr>
+  <td>23 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-21 16:57:08">10-21 16:57</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-21 18:00:00">FB7287<span class="sub2">開賽 10-21 18:00</span></td>
+  <td class="wrap">長崎成功丸 對 廣島三箭</td>
+  <td class="wrap small">讓球：客 廣島三箭 [-1/-1.5] @1.78</td>
+  <td class="wrap">主 長崎成功丸 [+1/+1.5]</td>
+  <td class="num">2.02</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+204</td>
+  <td class="num">+1.02</td>
+  <td class="wrap-wide small muted">score: HKJC FB7287 FT 4-0; line +1/+1.5 home -&gt; won</td>
+</tr><tr>
+  <td>22 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-21 16:57:08">10-21 16:57</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-21 18:00:00">FB7293<span class="sub2">開賽 10-21 18:00</span></td>
+  <td class="wrap">川崎前鋒 對 神戶勝利船</td>
+  <td class="wrap small">讓球：主 川崎前鋒 [0/+0.5] @1.82</td>
+  <td class="wrap">客 神戶勝利船 [0/-0.5]</td>
+  <td class="num">1.97</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB7293 FT 2-1; line -0.5/0 away -&gt; lost</td>
+</tr><tr>
+  <td>21 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-21 16:57:08">10-21 16:57</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-21 18:00:00">FB7285<span class="sub2">開賽 10-21 18:00</span></td>
+  <td class="wrap">FC東京 對 柏雷素爾</td>
+  <td class="wrap small">入球大細：大 [2.5/3] @1.74</td>
+  <td class="wrap">細 [2.5/3]</td>
+  <td class="num">1.97</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+194</td>
+  <td class="num">+0.97</td>
+  <td class="wrap-wide small muted">score: HKJC FB7285 FT 0-0; line 2.5/3 under -&gt; won</td>
+</tr><tr>
+  <td>9 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-17 19:03:51">10-17 19:03</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-17 19:30:00">FB6960<span class="sub2">開賽 10-17 19:30</span></td>
+  <td class="wrap">愛華頓 對 車路士</td>
+  <td class="wrap small">讓球：客 車路士 [0/-0.5] @1.95</td>
+  <td class="wrap">主 愛華頓 [0/+0.5]</td>
+  <td class="num">1.85</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="lost"><span class="status lost">輸</span></td>
+  <td class="num neg">-200</td>
+  <td class="num">-1.00</td>
+  <td class="wrap-wide small muted">score: HKJC FB6960 FT 0-2; line 0/+0.5 home -&gt; lost</td>
+</tr><tr>
+  <td>6 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-17 00:30:52">10-17 00:30</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-17 03:00:00">FB6924<span class="sub2">開賽 10-17 03:00</span></td>
+  <td class="wrap">拉科魯尼亞 對 利雲特</td>
+  <td class="wrap small">入球大細：大 [2.5] @1.68</td>
+  <td class="wrap">細 [2.5]</td>
+  <td class="num">2.05</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="won"><span class="status won">贏</span></td>
+  <td class="num pos">+210</td>
+  <td class="num">+1.05</td>
+  <td class="wrap-wide small muted">score: HKJC FB6924 FT 1-1; line 2.5 under -&gt; won</td>
+</tr><tr>
+  <td>5 <span class="tag">paper</span></td>
+  <td class="nowrap small" data-sort="2026-10-17 00:30:52">10-17 00:30</td>
+  <td class="nowrap">美加墨共贏</td>
+  <td class="nowrap small" data-sort="2026-10-17 02:30:00">FB6920<span class="sub2">開賽 10-17 02:30</span></td>
+  <td class="wrap">法蘭克福 對 科隆</td>
+  <td class="wrap small">讓球：主 法蘭克福 [-0.5/-1] @1.92</td>
+  <td class="wrap">客 科隆 [+0.5/+1]</td>
+  <td class="num">1.88</td>
+  <td class="num">200</td>
+  <td class="nowrap" data-sort="half_lost"><span class="status half_lost">輸半</span></td>
+  <td class="num neg">-100</td>
+  <td class="num">-0.50</td>
+  <td class="wrap-wide small muted">score: HKJC FB6920 FT 1-0; line +0.5/+1 away -&gt; half_lost</td>
+</tr>
+</tbody></table></div>
+
+
+
+</div>
+
+<div class="panel section" id="skips"><h2>略過原因</h2>
+  <div class="table-wrap"><table class="table compact"><thead><tr><th>Pick</th><th>出飛</th><th>原因</th><th>詳情</th></tr></thead><tbody>
+  <tr><td class="small">#47154</td><td class="small">01-02 19:09</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">line_9.5_not_offered(10.5,11.5,13.5,14.5)</td></tr><tr><td class="small">#47137</td><td class="small">01-02 15:21</td><td class="small">match_not_on_current_card</td><td class="small muted">悉尼FC v 布里斯本獅吼</td></tr><tr><td class="small">#47138</td><td class="small">01-02 15:21</td><td class="small">match_not_on_current_card</td><td class="small muted">悉尼FC v 布里斯本獅吼</td></tr><tr><td class="small">#47110</td><td class="small">01-01 22:25</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">tip +0.5 HKJC closest -0.5/-1.0 (until kickoff cut-off)</td></tr><tr><td class="small">#47089</td><td class="small">01-01 18:07</td><td class="small">match_not_on_current_card</td><td class="small muted">艾卜哈 v 艾法特</td></tr><tr><td class="small">#47085</td><td class="small">01-01 15:47</td><td class="small">match_not_on_current_card</td><td class="small muted">西悉尼流浪 v 麥克阿瑟FC</td></tr><tr><td class="small">#47086</td><td class="small">01-01 15:47</td><td class="small">match_not_on_current_card</td><td class="small muted">西悉尼流浪 v 麥克阿瑟FC</td></tr><tr><td class="small">#47054</td><td class="small">12-31 18:09</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">tip +0.5 HKJC closest -0.5/-1.0 (until kickoff cut-off)</td></tr><tr><td class="small">#47055</td><td class="small">12-31 18:09</td><td class="small">match_not_on_current_card</td><td class="small muted">艾科路德 v 哈森姆</td></tr><tr><td class="small">#47056</td><td class="small">12-31 18:09</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">closest_line_tie_3 (until kickoff cut-off)</td></tr><tr><td class="small">#47048</td><td class="small">12-31 15:19</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">closest_line_tie_3 (until kickoff cut-off)</td></tr><tr><td class="small">#47049</td><td class="small">12-31 15:19</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">line_10_not_offered(10.5,9.5,11.5,13.5,14.5) (until kickoff cut-off)</td></tr><tr><td class="small">#46976</td><td class="small">12-30 20:12</td><td class="small">match_not_on_current_card</td><td class="small muted">柴桢 v 金避皇冠</td></tr><tr><td class="small">#46971</td><td class="small">12-30 18:48</td><td class="small">too_close_to_kickoff</td><td class="small muted">1 min to ko</td></tr><tr><td class="small">#46972</td><td class="small">12-30 18:48</td><td class="small">too_close_to_kickoff</td><td class="small muted">1 min to ko</td></tr><tr><td class="small">#46963</td><td class="small">12-30 15:18</td><td class="small">match_not_on_current_card</td><td class="small muted">布里斯本獅吼 v 珀斯光輝</td></tr><tr><td class="small">#46926</td><td class="small">12-29 22:36</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">tip +0.5 HKJC closest +0.5/+1.0 (until kickoff cut-off)</td></tr><tr><td class="small">#46928</td><td class="small">12-29 22:36</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">tip 3 HKJC closest 3.0/3.5 (until kickoff cut-off)</td></tr><tr><td class="small">#46899</td><td class="small">12-29 19:57</td><td class="small">match_not_on_current_card</td><td class="small muted">迪拜聯 v 豪爾費坎</td></tr><tr><td class="small">#46900</td><td class="small">12-29 19:57</td><td class="small">match_not_on_current_card</td><td class="small muted">沙迦 v 納薩</td></tr><tr><td class="small">#46862</td><td class="small">12-28 20:58</td><td class="small">match_not_on_current_card</td><td class="small muted">簡達爾 v 阿爾烏拉</td></tr><tr><td class="small">#46861</td><td class="small">12-28 20:16</td><td class="small">match_not_on_current_card</td><td class="small muted">婆羅洲 v 馬都拉聯</td></tr><tr><td class="small">#46848</td><td class="small">12-28 18:29</td><td class="small">match_not_on_current_card</td><td class="small muted">多哈艾阿拉比 v 魯賽爾城</td></tr><tr><td class="small">#46849</td><td class="small">12-28 18:29</td><td class="small">match_not_on_current_card</td><td class="small muted">艾沙哈尼亞 v 艾梅西美</td></tr><tr><td class="small">#46850</td><td class="small">12-28 18:29</td><td class="small">match_not_on_current_card</td><td class="small muted">庫拉提爾特 v 阿爾比達SC</td></tr><tr><td class="small">#46841</td><td class="small">12-28 15:30</td><td class="small">match_not_on_current_card</td><td class="small muted">悉尼FC v 麥克阿瑟FC</td></tr><tr><td class="small">#46842</td><td class="small">12-28 15:30</td><td class="small">match_not_on_current_card</td><td class="small muted">悉尼FC v 麥克阿瑟FC</td></tr><tr><td class="small">#46804</td><td class="small">12-27 20:54</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">closest_line_tie_-0.5 (until kickoff cut-off)</td></tr><tr><td class="small">#46805</td><td class="small">12-27 20:54</td><td class="small">tip_line_not_on_hkjc</td><td class="small muted">tip 3 HKJC closest 3.0/3.5 (until kickoff cut-off)</td></tr><tr><td class="small">#46797</td><td class="small">12-27 19:53</td><td class="small">match_not_on_current_card</td><td class="small muted">拉查布里府 v 拉西陸萊聯</td></tr><tr><td class="small">#46784</td><td class="small">12-27 18:21</td><td class="small">match_not_on_current_card</td><td class="small muted">拉查布里府 v 薩萊星座</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="note">分析頁（公平賠率／冷手／classic soft-pause）仍喺 <a href="fade.html">反買</a>；呢頁係噪音 sleeve 嘅跟注飛式主介面。</div>
+
+
+  </main>
+  <footer class="footer">
+    唯讀 · Live ≠ Backtest（唔會混）· Tipsme 另計 · HKJC u：冇 HKJC 賠率嘅贏波 = 0u · 頻道計分 1u = HK$500（真錢注 1u = HK$200）· SQLite ro · PUBLIC · 頁面時間 2027-01-02 19:36 HKT
+  </footer>
+  <script src="static/sort.js" defer></script>
+<!-- algowise-theme -->
+<script src="static/algowise-theme.js" defer></script>
+</body>
+</html>

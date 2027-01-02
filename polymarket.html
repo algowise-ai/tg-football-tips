@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <base href="https://algowise-ai.github.io/tg-football-tips/" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polymarket 對比 · TG Football Tips</title>
+  <link rel="stylesheet" href="static/style.css" />
+<!-- algowise-theme-head -->
+<script>
+(function(){try{var m=localStorage.getItem("algowise-theme")||"system";
+document.documentElement.setAttribute("data-theme",m);
+var dark=window.matchMedia("(prefers-color-scheme: dark)").matches;
+var r=m==="light"?"light":m==="dark"?"dark":(dark?"dark":"light");
+document.documentElement.setAttribute("data-theme-resolved",r);
+}catch(e){}})();
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">⚽</span><span>TG Football Tips</span></div>
+    <nav>
+      <a href="index.html" class="">總覽</a>
+      <a href="channels.html" class="">頻道計分</a>
+      <a href="profile.html" class="">頻道判斷</a>
+      <a href="copybet.html" class="">跟注飛</a>
+      
+      <a href="fade.html" class="">反買</a>
+      <a href="fade_noise.html" class="">噪音反買</a>
+      <a href="polymarket.html" class="active">Polymarket 對比</a>
+      <a href="tipsme.html" class="">Tipsme</a>
+      <a href="api/summary.json" class="muted">API</a>
+    </nav>
+  </header>
+  <main class="container">
+    
+<h1>Polymarket vs HKJC（paper，冇錢包）</h1>
+<div class="note" style="margin-top:0;margin-bottom:0.8rem">Polymarket 數據只用 Polymarket bot 嘅唯讀 lookup script（每場 20 秒上限）。賠率 = 買 US$50 嘅 ask-book VWAP（decimal = 股數／成本，未計手續費）；$50 填唔晒嘅一邊當「薄」唔比價。
+完全同一注先比：1X2 ↔ moneyline；大細 x.5 ↔ O/U x.5；讓球單一半球盤 ↔ spreads（±0.5 用 moneyline）；讓球主客和（HHA，整數盤）主／客 ↔ spreads 同一結果（和局冇對應）。四分一盤（2.5/3、-0.5/-1）同整數讓球盤 Polymarket 冇對應，只列附近盤。
+抽水（overround）：HKJC = Σ 1/賠率；Polymarket = 同一組結果 $50 VWAP 價之和。只供比較，唔影響任何結算／本金／推送。</div>
+
+
+<div class="cards">
+  <div class="card"><div class="label">HKJC 未來 48h 場數</div><div class="value">0</div><div class="sub">快照 01-02 19:34 · 出錯 77</div></div>
+  <div class="card"><div class="label">有任何 Polymarket 市場</div><div class="value">-%</div><div class="sub">1X2↔moneyline None%</div></div>
+  <div class="card"><div class="label">大細同一條盤</div><div class="value">None%</div><div class="sub">主線 None%</div></div>
+  <div class="card"><div class="label">讓球（HDC）同一條盤</div><div class="value">None%</div><div class="sub">主線 None% · HHA↔spreads None%</div></div>
+  <div class="card"><div class="label">PM 賠率較高</div><div class="value">-%</div><div class="sub">0/0 邊 · 平均 -</div></div>
+  <div class="card"><div class="label">主線冇完全對應</div><div class="value">0</div><div class="sub">四分一／整數盤（HDC+大細）</div></div>
+</div>
+
+<div class="panel section"><h2>抽水比較（同一批完全同盤）</h2>
+<div class="table-wrap"><table class="table compact dense"><thead><tr><th>池</th><th class="num">比到價</th><th class="num">HKJC 平均抽水</th><th class="num">Polymarket 平均抽水</th><th>備註</th></tr></thead><tbody>
+<tr><td>1X2（HAD ↔ moneyline）</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="small muted">3 個 YES 市場</td></tr>
+<tr><td>大細（HIL ↔ O/U）</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="small muted">HKJC 0 條盤，其中半球 0</td></tr>
+<tr><td>讓球（HDC ↔ spreads）</td><td class="num">0</td><td class="num">-</td><td class="num">-</td><td class="small muted">HKJC 0 條盤，其中半球 0</td></tr>
+<tr><td>讓球主客和（HHA ↔ spreads）</td><td class="num">0 邊</td><td class="num">-</td><td class="num">-</td><td class="small muted">和局冇對應，只逐邊比</td></tr>
+</tbody></table></div></div>
+
+<div class="panel section"><h2>完全同盤價錢比較（HKJC vs PM $50 VWAP）</h2>
+<div class="empty">未有完全同盤</div></div>
+
+<div class="panel section"><h2>主線冇完全對應（附近 Polymarket 盤）</h2>
+<div class="empty">冇</div></div>
+
+
+<div class="panel section"><h2>歷史覆蓋（只計有冇市場）</h2>
+
+<div class="table-wrap"><table class="table compact dense"><thead><tr><th>來源</th><th class="num">注／飛</th><th class="num">場數</th><th class="num">PM 有賽事</th><th class="num">moneyline</th><th class="num">moneyline 已結算</th><th class="num">totals</th><th class="num">spreads</th></tr></thead><tbody>
+<tr><td>Live 反買（有對面實價）</td><td class="num">1143</td><td class="num">695</td><td class="num">0（0%）</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>跟注飛 paper slips</td><td class="num">429</td><td class="num">161</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+</tbody></table></div>
+<div class="note">coverage only: Polymarket price history exists for ~1077 moneyline markets; spreads / O-U history not backfilled。lookup 每場只回傳頭 5 個 event，大賽會漏 moneyline 主 event，moneyline 數用 Polymarket DB 唯讀補查。快照 2027-01-02 04:51:04。</div>
+</div>
+
+
+<div class="panel section"><h2>前瞻記錄 pm_quotes（跟注飛 / 反買 paper 出飛當刻）</h2>
+<div class="note" style="margin-top:0">共 200 條；狀態：error 42、matched 17、no_same_line 107、pool_not_on_pm 16、no_event 18；完全同盤有價 17 條，PM 較高 17 條，平均差 +8.3%。每個 live cycle 最多 4 次 lookup、每次 20 秒上限；出錯最多重試 3 次。</div>
+<div class="table-wrap"><table class="table compact dense"><thead><tr><th>類別</th><th>#</th><th>記錄時間</th><th>場次／開賽</th><th>賽事</th><th>池／盤／選擇</th><th class="num">HKJC</th><th>狀態</th><th class="num">PM VWAP</th><th class="num">PM 對面</th><th class="num">PM 抽水</th><th class="num">流動性 US$</th><th>附近盤</th></tr></thead><tbody>
+<tr><td>跟注</td><td>437</td><td class="nowrap small" data-sort="2027-01-02 13:42:26">01-02 13:42</td><td class="nowrap small">FB1109<span class="sub2">01-03 01:00</span></td><td class="wrap small">Roma v Frosinone</td>
+<td class="nowrap small">HIL 4.0/4.5 over</td><td class="num">1.83</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>436</td><td class="nowrap small" data-sort="2027-01-02 13:42:26">01-02 13:42</td><td class="nowrap small">FB1109<span class="sub2">01-03 01:00</span></td><td class="wrap small">Roma v Frosinone</td>
+<td class="nowrap small">HIL 4.0/4.5 over</td><td class="num">1.83</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>435</td><td class="nowrap small" data-sort="2027-01-02 13:25:30">01-02 13:25</td><td class="nowrap small">FB1109<span class="sub2">01-03 01:00</span></td><td class="wrap small">Roma v Frosinone</td>
+<td class="nowrap small">HIL 4.0/4.5 over</td><td class="num">1.83</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>434</td><td class="nowrap small" data-sort="2027-01-02 13:25:30">01-02 13:25</td><td class="nowrap small">FB1113<span class="sub2">01-02 21:00</span></td><td class="wrap small">Vallecano v Atletico Madrid</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.77</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>433</td><td class="nowrap small" data-sort="2027-01-02 13:25:30">01-02 13:25</td><td class="nowrap small">FB1113<span class="sub2">01-02 21:00</span></td><td class="wrap small">Vallecano v Atletico Madrid</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.77</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>432</td><td class="nowrap small" data-sort="2027-01-02 13:25:30">01-02 13:25</td><td class="nowrap small">FB1113<span class="sub2">01-02 21:00</span></td><td class="wrap small">Vallecano v Atletico Madrid</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.77</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>431</td><td class="nowrap small" data-sort="2027-01-01 23:12:41">01-01 23:12</td><td class="nowrap small">FB1063<span class="sub2">01-02 04:00</span></td><td class="wrap small">Leeds v Everton</td>
+<td class="nowrap small">HIL 2.0/2.5 under</td><td class="num">1.93</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>430</td><td class="nowrap small" data-sort="2027-01-01 23:12:41">01-01 23:12</td><td class="nowrap small">FB1063<span class="sub2">01-02 04:00</span></td><td class="wrap small">Leeds v Everton</td>
+<td class="nowrap small">HIL 2.0/2.5 under</td><td class="num">1.93</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>429</td><td class="nowrap small" data-sort="2027-01-01 23:12:41">01-01 23:12</td><td class="nowrap small">FB1063<span class="sub2">01-02 04:00</span></td><td class="wrap small">Leeds v Everton</td>
+<td class="nowrap small">HIL 2.0/2.5 under</td><td class="num">1.93</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>428</td><td class="nowrap small" data-sort="2027-01-01 12:40:17">01-01 12:40</td><td class="nowrap small">FB1076<span class="sub2">01-01 20:30</span></td><td class="wrap small">Millwall v Wolves</td>
+<td class="nowrap small">HIL 2.5 under</td><td class="num">1.85</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>427</td><td class="nowrap small" data-sort="2027-01-01 12:40:17">01-01 12:40</td><td class="nowrap small">FB1076<span class="sub2">01-01 20:30</span></td><td class="wrap small">Millwall v Wolves</td>
+<td class="nowrap small">HIL 2.5 under</td><td class="num">1.85</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>426</td><td class="nowrap small" data-sort="2026-12-31 11:46:38">12-31 11:46</td><td class="nowrap small">FB1015<span class="sub2">12-31 16:00</span></td><td class="wrap small">Central Coast Mariners v Melbourne City</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.80</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>425</td><td class="nowrap small" data-sort="2026-12-31 11:46:38">12-31 11:46</td><td class="nowrap small">FB1015<span class="sub2">12-31 16:00</span></td><td class="wrap small">Central Coast Mariners v Melbourne City</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.80</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>424</td><td class="nowrap small" data-sort="2026-12-31 11:46:38">12-31 11:46</td><td class="nowrap small">FB1015<span class="sub2">12-31 16:00</span></td><td class="wrap small">Central Coast Mariners v Melbourne City</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.80</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>423</td><td class="nowrap small" data-sort="2026-12-30 23:15:49">12-30 23:15</td><td class="nowrap small">FB1037<span class="sub2">12-31 04:15</span></td><td class="wrap small">Ipswich v Chelsea</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.78</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>422</td><td class="nowrap small" data-sort="2026-12-30 23:15:49">12-30 23:15</td><td class="nowrap small">FB1037<span class="sub2">12-31 04:15</span></td><td class="wrap small">Ipswich v Chelsea</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.78</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>421</td><td class="nowrap small" data-sort="2026-12-30 23:15:49">12-30 23:15</td><td class="nowrap small">FB1039<span class="sub2">12-31 03:30</span></td><td class="wrap small">Manchester Utd v Sunderland</td>
+<td class="nowrap small">HDC -1.0 home</td><td class="num">1.84</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>420</td><td class="nowrap small" data-sort="2026-12-30 23:15:49">12-30 23:15</td><td class="nowrap small">FB1039<span class="sub2">12-31 03:30</span></td><td class="wrap small">Manchester Utd v Sunderland</td>
+<td class="nowrap small">HDC -1.0 home</td><td class="num">1.84</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>419</td><td class="nowrap small" data-sort="2026-12-30 22:52:15">12-30 22:52</td><td class="nowrap small">FB1042<span class="sub2">12-31 03:30</span></td><td class="wrap small">Coventry v Brentford</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.83</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>418</td><td class="nowrap small" data-sort="2026-12-30 22:52:15">12-30 22:52</td><td class="nowrap small">FB1042<span class="sub2">12-31 03:30</span></td><td class="wrap small">Coventry v Brentford</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.83</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>417</td><td class="nowrap small" data-sort="2026-12-29 23:06:30">12-29 23:06</td><td class="nowrap small">FB0996<span class="sub2">12-30 04:15</span></td><td class="wrap small">Everton v Manchester City</td>
+<td class="nowrap small">HDC +1.0 away</td><td class="num">1.96</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>416</td><td class="nowrap small" data-sort="2026-12-29 22:53:30">12-29 22:53</td><td class="nowrap small">FB0996<span class="sub2">12-30 04:15</span></td><td class="wrap small">Everton v Manchester City</td>
+<td class="nowrap small">CHL 10.5 over</td><td class="num">2.02</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>415</td><td class="nowrap small" data-sort="2026-12-29 22:33:57">12-29 22:33</td><td class="nowrap small">FB0996<span class="sub2">12-30 04:15</span></td><td class="wrap small">Everton v Manchester City</td>
+<td class="nowrap small">CHL 10.5 over</td><td class="num">2.02</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>414</td><td class="nowrap small" data-sort="2026-12-29 22:33:57">12-29 22:33</td><td class="nowrap small">FB1029<span class="sub2">12-30 03:45</span></td><td class="wrap small">Watford v Wolves</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.77</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>413</td><td class="nowrap small" data-sort="2026-12-29 22:33:57">12-29 22:33</td><td class="nowrap small">FB1029<span class="sub2">12-30 03:45</span></td><td class="wrap small">Watford v Wolves</td>
+<td class="nowrap small">HDC +0.5/+1.0 away</td><td class="num">1.77</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>412</td><td class="nowrap small" data-sort="2026-12-29 22:33:57">12-29 22:33</td><td class="nowrap small">FB0997<span class="sub2">12-30 03:30</span></td><td class="wrap small">Hull City v Leeds</td>
+<td class="nowrap small">HIL 2.0/2.5 under</td><td class="num">1.97</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>411</td><td class="nowrap small" data-sort="2026-12-29 22:14:45">12-29 22:14</td><td class="nowrap small">FB0997<span class="sub2">12-30 03:30</span></td><td class="wrap small">Hull City v Leeds</td>
+<td class="nowrap small">HIL 2.0/2.5 under</td><td class="num">1.97</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>410</td><td class="nowrap small" data-sort="2026-12-29 22:14:45">12-29 22:14</td><td class="nowrap small">FB0997<span class="sub2">12-30 03:30</span></td><td class="wrap small">Hull City v Leeds</td>
+<td class="nowrap small">HIL 2.0/2.5 under</td><td class="num">1.97</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>409</td><td class="nowrap small" data-sort="2026-12-29 22:14:45">12-29 22:14</td><td class="nowrap small">FB0998<span class="sub2">12-30 03:30</span></td><td class="wrap small">Tottenham v Brighton</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.88</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>408</td><td class="nowrap small" data-sort="2026-12-29 22:14:45">12-29 22:14</td><td class="nowrap small">FB0998<span class="sub2">12-30 03:30</span></td><td class="wrap small">Tottenham v Brighton</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.88</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>407</td><td class="nowrap small" data-sort="2026-12-28 22:06:24">12-28 22:06</td><td class="nowrap small">FB0955<span class="sub2">12-29 02:45</span></td><td class="wrap small">Gil Vicente v Arouca</td>
+<td class="nowrap small">HDC 0.0/-0.5 away</td><td class="num">2.09</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>406</td><td class="nowrap small" data-sort="2026-12-28 22:06:24">12-28 22:06</td><td class="nowrap small">FB0955<span class="sub2">12-29 02:45</span></td><td class="wrap small">Gil Vicente v Arouca</td>
+<td class="nowrap small">HDC 0.0/-0.5 away</td><td class="num">2.09</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>405</td><td class="nowrap small" data-sort="2026-12-28 22:06:24">12-28 22:06</td><td class="nowrap small">FB0955<span class="sub2">12-29 02:45</span></td><td class="wrap small">Gil Vicente v Arouca</td>
+<td class="nowrap small">HDC 0.0/-0.5 away</td><td class="num">2.09</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>404</td><td class="nowrap small" data-sort="2026-12-27 21:44:31">12-27 21:44</td><td class="nowrap small">FB0896<span class="sub2">12-28 03:00</span></td><td class="wrap small">Crystal Palace v Arsenal</td>
+<td class="nowrap small">HDC +1.0/+1.5 away</td><td class="num">1.79</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>403</td><td class="nowrap small" data-sort="2026-12-27 21:44:31">12-27 21:44</td><td class="nowrap small">FB0896<span class="sub2">12-28 03:00</span></td><td class="wrap small">Crystal Palace v Arsenal</td>
+<td class="nowrap small">HDC +1.0/+1.5 away</td><td class="num">1.79</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>402</td><td class="nowrap small" data-sort="2026-12-27 21:44:31">12-27 21:44</td><td class="nowrap small">FB0896<span class="sub2">12-28 03:00</span></td><td class="wrap small">Crystal Palace v Arsenal</td>
+<td class="nowrap small">HDC +1.0/+1.5 away</td><td class="num">1.79</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>401</td><td class="nowrap small" data-sort="2026-12-27 12:13:14">12-27 12:13</td><td class="nowrap small">FB0911<span class="sub2">12-27 15:00</span></td><td class="wrap small">Melbourne City v Auckland FC</td>
+<td class="nowrap small">HIL 2.5 over</td><td class="num">1.71</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>400</td><td class="nowrap small" data-sort="2026-12-27 12:13:14">12-27 12:13</td><td class="nowrap small">FB0911<span class="sub2">12-27 15:00</span></td><td class="wrap small">Melbourne City v Auckland FC</td>
+<td class="nowrap small">HIL 2.5 over</td><td class="num">1.71</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>399</td><td class="nowrap small" data-sort="2026-12-27 12:13:14">12-27 12:13</td><td class="nowrap small">FB0911<span class="sub2">12-27 15:00</span></td><td class="wrap small">Melbourne City v Auckland FC</td>
+<td class="nowrap small">HIL 2.5 over</td><td class="num">1.71</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>398</td><td class="nowrap small" data-sort="2026-12-26 20:43:24">12-26 20:43</td><td class="nowrap small">FB1103<span class="sub2">12-26 23:00</span></td><td class="wrap small">Tottenham v Bournemouth</td>
+<td class="nowrap small">HDC 0.0/-0.5 home</td><td class="num">1.86</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>397</td><td class="nowrap small" data-sort="2026-12-26 20:43:24">12-26 20:43</td><td class="nowrap small">FB1103<span class="sub2">12-26 23:00</span></td><td class="wrap small">Tottenham v Bournemouth</td>
+<td class="nowrap small">HDC 0.0/-0.5 home</td><td class="num">1.86</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>396</td><td class="nowrap small" data-sort="2026-12-26 20:43:24">12-26 20:43</td><td class="nowrap small">FB1103<span class="sub2">12-26 23:00</span></td><td class="wrap small">Tottenham v Bournemouth</td>
+<td class="nowrap small">HDC 0.0/-0.5 home</td><td class="num">1.86</td><td class="small">error</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>395</td><td class="nowrap small" data-sort="2026-12-19 22:52:54">12-19 22:52</td><td class="nowrap small">FB0736<span class="sub2">12-20 04:00</span></td><td class="wrap small">Barcelona v Real Sociedad</td>
+<td class="nowrap small">HIL 4.5 under</td><td class="num">1.83</td><td class="small">matched</td>
+<td class="num">1.89</td><td class="num">2.08</td><td class="num">1.0%</td><td class="num">83,875</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>394</td><td class="nowrap small" data-sort="2026-12-19 22:44:22">12-19 22:44</td><td class="nowrap small">FB0736<span class="sub2">12-20 04:00</span></td><td class="wrap small">Barcelona v Real Sociedad</td>
+<td class="nowrap small">HIL 4.5 under</td><td class="num">1.83</td><td class="small">matched</td>
+<td class="num">1.89</td><td class="num">2.08</td><td class="num">1.0%</td><td class="num">83,875</td><td class="wrap small muted"></td></tr><tr><td>跟注</td><td>393</td><td class="nowrap small" data-sort="2026-12-19 22:44:22">12-19 22:44</td><td class="nowrap small">FB0734<span class="sub2">12-20 03:45</span></td><td class="wrap small">Roma v Juventus</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.74</td><td class="small">no_same_line</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted">[{&#34;line&#34;: 2.5, &#34;odds&#34;: 1.7544, &#34;opp&#34;: 2.2727, &#34;type&#34;: &#34;totals&#34;}, {&#34;line&#34;: 3.5, &#34;odds&#34;: 2.8057, &#34;opp&#34;: 1.5152, &#34;type&#34;: &#34;totals&#34;}]</td></tr><tr><td>跟注</td><td>392</td><td class="nowrap small" data-sort="2026-12-19 22:44:22">12-19 22:44</td><td class="nowrap small">FB0734<span class="sub2">12-20 03:45</span></td><td class="wrap small">Roma v Juventus</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.74</td><td class="small">no_same_line</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted">[{&#34;line&#34;: 2.5, &#34;odds&#34;: 1.7544, &#34;opp&#34;: 2.2727, &#34;type&#34;: &#34;totals&#34;}, {&#34;line&#34;: 3.5, &#34;odds&#34;: 2.8057, &#34;opp&#34;: 1.5152, &#34;type&#34;: &#34;totals&#34;}]</td></tr><tr><td>跟注</td><td>391</td><td class="nowrap small" data-sort="2026-12-19 22:44:22">12-19 22:44</td><td class="nowrap small">FB0734<span class="sub2">12-20 03:45</span></td><td class="wrap small">Roma v Juventus</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.74</td><td class="small">no_same_line</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted">[{&#34;line&#34;: 2.5, &#34;odds&#34;: 1.7544, &#34;opp&#34;: 2.2727, &#34;type&#34;: &#34;totals&#34;}, {&#34;line&#34;: 3.5, &#34;odds&#34;: 2.8057, &#34;opp&#34;: 1.5152, &#34;type&#34;: &#34;totals&#34;}]</td></tr><tr><td>跟注</td><td>390</td><td class="nowrap small" data-sort="2026-12-19 11:49:20">12-19 11:49</td><td class="nowrap small">FB1001<span class="sub2">12-19 14:00</span></td><td class="wrap small">Vissel Kobe v Yokohama F.Marinos</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.89</td><td class="small">no_same_line</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted">[{&#34;line&#34;: 2.5, &#34;odds&#34;: 1.7544, &#34;opp&#34;: 2.2727, &#34;type&#34;: &#34;totals&#34;}, {&#34;line&#34;: 3.5, &#34;odds&#34;: 2.9412, &#34;opp&#34;: 1.4925, &#34;type&#34;: &#34;totals&#34;}]</td></tr><tr><td>跟注</td><td>389</td><td class="nowrap small" data-sort="2026-12-19 11:49:20">12-19 11:49</td><td class="nowrap small">FB1001<span class="sub2">12-19 14:00</span></td><td class="wrap small">Vissel Kobe v Yokohama F.Marinos</td>
+<td class="nowrap small">HIL 2.5/3.0 over</td><td class="num">1.89</td><td class="small">no_same_line</td>
+<td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td class="wrap small muted">[{&#34;line&#34;: 2.5, &#34;odds&#34;: 1.7544, &#34;opp&#34;: 2.2727, &#34;type&#34;: &#34;totals&#34;}, {&#34;line&#34;: 3.5, &#34;odds&#34;: 2.9412, &#34;opp&#34;: 1.4925, &#34;type&#34;: &#34;totals&#34;}]</td></tr><tr><td>跟注</td><td>388</td><td class="nowrap small" data-sort="2026-12-18 22:40:10">12-18 22:40</td><td class="nowrap small">FB0685<span class="sub2">12-19 01:30</span></td><td class="wrap small">Frosinone v Lazio</td>
+<td class="nowrap small">HIL 3.5 over</td><td class="num">1.82</td><td class="small">matched</td>
+<td class="num">2.00</td><td class="num">1.96</td><td class="num">1.0%</td><td class="num">228,245</td><td class="wrap small muted"></td></tr>
+</tbody></table></div></div>
+
+<div class="panel section"><h2>每場覆蓋（HKJC 卡未來 48h）</h2>
+<div class="table-wrap"><table class="table compact dense"><thead><tr><th>場次</th><th>開賽</th><th>賽事</th><th>PM</th><th>PM 賽事</th><th>1X2</th><th>大細同盤</th><th>讓球同盤</th><th>HHA</th></tr></thead><tbody>
+<tr><td class="nowrap">FB1123</td><td class="nowrap small" data-sort="2027-01-02 20:30">01-02 20:30</td><td class="wrap small">Brighton v Manchester Utd</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1139</td><td class="nowrap small" data-sort="2027-01-02 20:30">01-02 20:30</td><td class="wrap small">Dundee v Dundee Utd</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1150</td><td class="nowrap small" data-sort="2027-01-02 20:55">01-02 20:55</td><td class="wrap small">Dubai United FC v Al Ain</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1152</td><td class="nowrap small" data-sort="2027-01-02 20:55">01-02 20:55</td><td class="wrap small">Al Dhafra v Ajman Club</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1113</td><td class="nowrap small" data-sort="2027-01-02 21:00">01-02 21:00</td><td class="wrap small">Vallecano v Atletico Madrid</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1159</td><td class="nowrap small" data-sort="2027-01-02 21:00">01-02 21:00</td><td class="wrap small">Eibar v Real Sociedad B</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1146</td><td class="nowrap small" data-sort="2027-01-02 21:15">01-02 21:15</td><td class="wrap small">Lusail SC v Al Bidda</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1066</td><td class="nowrap small" data-sort="2027-01-02 21:30">01-02 21:30</td><td class="wrap small">Al Faisaly FC v Al Riyadh</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1106</td><td class="nowrap small" data-sort="2027-01-02 22:00">01-02 22:00</td><td class="wrap small">Fiorentina v Lazio</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1110</td><td class="nowrap small" data-sort="2027-01-02 22:00">01-02 22:00</td><td class="wrap small">AC Torino v Venezia</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1067</td><td class="nowrap small" data-sort="2027-01-02 22:55">01-02 22:55</td><td class="wrap small">Diriyah Club v Al Shabab</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1122</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Liverpool v Coventry</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1142</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Arsenal v Ipswich</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1141</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Brentford v Crystal Palace</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1144</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Nottingham Forest v Fulham</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1124</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Sunderland v Hull City</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1155</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Falkirk v Hibernian</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1157</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Hearts v Kilmarnock</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1156</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Motherwell v St. Johnstone</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1176</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Cambridge Utd v Mansfield</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1175</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Plymouth v Luton</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1174</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Stockport v Burton Albion</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1173</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Gillingham v Exeter City</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1172</td><td class="nowrap small" data-sort="2027-01-02 23:00">01-02 23:00</td><td class="wrap small">Northampton v Bristol Rovers</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1116</td><td class="nowrap small" data-sort="2027-01-02 23:15">01-02 23:15</td><td class="wrap small">Levante v Valencia</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1160</td><td class="nowrap small" data-sort="2027-01-02 23:15">01-02 23:15</td><td class="wrap small">Girona v Sabadell</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1151</td><td class="nowrap small" data-sort="2027-01-02 23:45">01-02 23:45</td><td class="wrap small">Al Wasl v Al Nasr SC</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1100</td><td class="nowrap small" data-sort="2027-01-03 00:00">01-03 00:00</td><td class="wrap small">Brest v Marseille</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1145</td><td class="nowrap small" data-sort="2027-01-03 00:00">01-03 00:00</td><td class="wrap small">Al Markhiya v Al Khor</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1068</td><td class="nowrap small" data-sort="2027-01-03 00:30">01-03 00:30</td><td class="wrap small">Al Qadsiah v Al Khaleej</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1109</td><td class="nowrap small" data-sort="2027-01-03 01:00">01-03 01:00</td><td class="wrap small">Roma v Frosinone</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1125</td><td class="nowrap small" data-sort="2027-01-03 01:30">01-03 01:30</td><td class="wrap small">Bournemouth v Aston Villa</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1115</td><td class="nowrap small" data-sort="2027-01-03 01:30">01-03 01:30</td><td class="wrap small">Real Sociedad v Osasuna</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1161</td><td class="nowrap small" data-sort="2027-01-03 01:30">01-03 01:30</td><td class="wrap small">Valladolid v Burgos</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1131</td><td class="nowrap small" data-sort="2027-01-03 02:00">01-03 02:00</td><td class="wrap small">Montpellier v Guingamp</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1132</td><td class="nowrap small" data-sort="2027-01-03 02:00">01-03 02:00</td><td class="wrap small">Clermont v Pau FC</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1129</td><td class="nowrap small" data-sort="2027-01-03 02:00">01-03 02:00</td><td class="wrap small">Dijon v Nantes</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1127</td><td class="nowrap small" data-sort="2027-01-03 02:00">01-03 02:00</td><td class="wrap small">Dunkerque v Boulogne Sur Mer</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1130</td><td class="nowrap small" data-sort="2027-01-03 02:00">01-03 02:00</td><td class="wrap small">Grenoble Foot v Sochaux</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1128</td><td class="nowrap small" data-sort="2027-01-03 02:00">01-03 02:00</td><td class="wrap small">Rodez v Red Star</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1104</td><td class="nowrap small" data-sort="2027-01-03 03:45">01-03 03:45</td><td class="wrap small">Monza v AC Milan</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1117</td><td class="nowrap small" data-sort="2027-01-03 04:00">01-03 04:00</td><td class="wrap small">Espanyol v Barcelona</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1098</td><td class="nowrap small" data-sort="2027-01-03 04:00">01-03 04:00</td><td class="wrap small">Monaco v Nice</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1097</td><td class="nowrap small" data-sort="2027-01-03 04:00">01-03 04:00</td><td class="wrap small">Troyes v Rennes</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1096</td><td class="nowrap small" data-sort="2027-01-03 04:00">01-03 04:00</td><td class="wrap small">Lorient v Auxerre</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1095</td><td class="nowrap small" data-sort="2027-01-03 04:00">01-03 04:00</td><td class="wrap small">Toulouse v Angers SCO</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1181</td><td class="nowrap small" data-sort="2027-01-03 04:00">01-03 04:00</td><td class="wrap small">CF Granada v Almeria</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1137</td><td class="nowrap small" data-sort="2027-01-03 04:30">01-03 04:30</td><td class="wrap small">Sporting v Santa Clara</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1133</td><td class="nowrap small" data-sort="2027-01-03 14:00">01-03 14:00</td><td class="wrap small">Melbourne Victory v Perth Glory</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1108</td><td class="nowrap small" data-sort="2027-01-03 19:30">01-03 19:30</td><td class="wrap small">Inter Milan v Sassuolo</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1147</td><td class="nowrap small" data-sort="2027-01-03 20:00">01-03 20:00</td><td class="wrap small">BG Pathum Utd v Ratchaburi</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1140</td><td class="nowrap small" data-sort="2027-01-03 20:00">01-03 20:00</td><td class="wrap small">Rangers v Celtic</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1114</td><td class="nowrap small" data-sort="2027-01-03 21:00">01-03 21:00</td><td class="wrap small">Villarreal v Sevilla</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1162</td><td class="nowrap small" data-sort="2027-01-03 21:00">01-03 21:00</td><td class="wrap small">Cordoba v FC Andorra</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1143</td><td class="nowrap small" data-sort="2027-01-03 22:00">01-03 22:00</td><td class="wrap small">Chelsea v Newcastle</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1107</td><td class="nowrap small" data-sort="2027-01-03 22:00">01-03 22:00</td><td class="wrap small">Como v Lecce</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1134</td><td class="nowrap small" data-sort="2027-01-03 22:00">01-03 22:00</td><td class="wrap small">Udinese v Atalanta</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1103</td><td class="nowrap small" data-sort="2027-01-03 22:00">01-03 22:00</td><td class="wrap small">Le Mans v Lyon</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1158</td><td class="nowrap small" data-sort="2027-01-03 22:30">01-03 22:30</td><td class="wrap small">St. Mirren v Aberdeen</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1121</td><td class="nowrap small" data-sort="2027-01-03 23:15">01-03 23:15</td><td class="wrap small">Real Madrid v Getafe</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1163</td><td class="nowrap small" data-sort="2027-01-03 23:15">01-03 23:15</td><td class="wrap small">Cadiz v Albacete</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1135</td><td class="nowrap small" data-sort="2027-01-03 23:30">01-03 23:30</td><td class="wrap small">Moreirense v Viseu</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1164</td><td class="nowrap small" data-sort="2027-01-03 23:30">01-03 23:30</td><td class="wrap small">Farense v Academica Coimbra</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1101</td><td class="nowrap small" data-sort="2027-01-04 00:15">01-04 00:15</td><td class="wrap small">Lille v Strasbourg</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1102</td><td class="nowrap small" data-sort="2027-01-04 00:15">01-04 00:15</td><td class="wrap small">Paris FC v Le Havre</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1064</td><td class="nowrap small" data-sort="2027-01-04 00:30">01-04 00:30</td><td class="wrap small">Manchester City v Tottenham</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1112</td><td class="nowrap small" data-sort="2027-01-04 01:00">01-04 01:00</td><td class="wrap small">Parma v Napoli</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1120</td><td class="nowrap small" data-sort="2027-01-04 01:30">01-04 01:30</td><td class="wrap small">Malaga v CF Elche</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1119</td><td class="nowrap small" data-sort="2027-01-04 01:30">01-04 01:30</td><td class="wrap small">Santander v Bilbao</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1165</td><td class="nowrap small" data-sort="2027-01-04 01:30">01-04 01:30</td><td class="wrap small">Las Palmas v Tenerife</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1166</td><td class="nowrap small" data-sort="2027-01-04 01:30">01-04 01:30</td><td class="wrap small">Oviedo v Castellon</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1167</td><td class="nowrap small" data-sort="2027-01-04 02:00">01-04 02:00</td><td class="wrap small">Gil Vicente v Braga</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1111</td><td class="nowrap small" data-sort="2027-01-04 03:45">01-04 03:45</td><td class="wrap small">Bologna v Juventus</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1099</td><td class="nowrap small" data-sort="2027-01-04 03:45">01-04 03:45</td><td class="wrap small">Lens v Paris Saint Germain</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1118</td><td class="nowrap small" data-sort="2027-01-04 04:00">01-04 04:00</td><td class="wrap small">Celta Vigo v Deportivo</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1168</td><td class="nowrap small" data-sort="2027-01-04 04:00">01-04 04:00</td><td class="wrap small">Mallorca v Gijon</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr><tr><td class="nowrap">FB1136</td><td class="nowrap small" data-sort="2027-01-04 04:30">01-04 04:30</td><td class="wrap small">Guimaraes v Rio Ave</td><td>出錯</td><td class="wrap small muted"></td>
+<td></td><td></td><td></td><td></td></tr>
+</tbody></table></div></div>
+<div class="note">報告：data/live/pm_compare.md / .json（2027-01-02 19:34:36）。覆蓋快照每晚 nightly 重跑（scripts/pm_compare.py --coverage --history）。</div>
+
+
+  </main>
+  <footer class="footer">
+    唯讀 · Live ≠ Backtest（唔會混）· Tipsme 另計 · HKJC u：冇 HKJC 賠率嘅贏波 = 0u · 頻道計分 1u = HK$500（真錢注 1u = HK$200）· SQLite ro · PUBLIC · 頁面時間 2027-01-02 19:36 HKT
+  </footer>
+  <script src="static/sort.js" defer></script>
+<!-- algowise-theme -->
+<script src="static/algowise-theme.js" defer></script>
+</body>
+</html>

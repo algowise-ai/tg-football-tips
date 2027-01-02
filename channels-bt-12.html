@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <base href="https://algowise-ai.github.io/tg-football-tips/" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>頻道計分 · TG Football Tips</title>
+  <link rel="stylesheet" href="static/style.css" />
+<!-- algowise-theme-head -->
+<script>
+(function(){try{var m=localStorage.getItem("algowise-theme")||"system";
+document.documentElement.setAttribute("data-theme",m);
+var dark=window.matchMedia("(prefers-color-scheme: dark)").matches;
+var r=m==="light"?"light":m==="dark"?"dark":(dark?"dark":"light");
+document.documentElement.setAttribute("data-theme-resolved",r);
+}catch(e){}})();
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">⚽</span><span>TG Football Tips</span></div>
+    <nav>
+      <a href="index.html" class="">總覽</a>
+      <a href="channels.html" class="active">頻道計分</a>
+      <a href="profile.html" class="">頻道判斷</a>
+      <a href="copybet.html" class="">跟注飛</a>
+      
+      <a href="fade.html" class="">反買</a>
+      <a href="fade_noise.html" class="">噪音反買</a>
+      <a href="polymarket.html" class="">Polymarket 對比</a>
+      <a href="tipsme.html" class="">Tipsme</a>
+      <a href="api/summary.json" class="muted">API</a>
+    </nav>
+  </header>
+  <main class="container">
+    
+<h1>頻道計分 · 回測 Backtest</h1>
+<div class="tabs">
+  <a href="channels-live-12.html" class="">Live 前瞻</a>
+  <a href="channels-bt-12.html" class="active">Backtest 回測</a>
+  <span class="sep"></span>
+  <a href="channels-bt-1d.html" class="">1 日</a><a href="channels-bt-2d.html" class="">2 日</a><a href="channels-bt-3d.html" class="">3 日</a><a href="channels-bt-4d.html" class="">4 日</a><a href="channels-bt-5d.html" class="">5 日</a><a href="channels-bt-1w.html" class="">1 週</a><a href="channels-bt-2w.html" class="">2 週</a><a href="channels-bt-3w.html" class="">3 週</a><a href="channels-bt-1.html" class="">1 個月</a><a href="channels-bt-3.html" class="">3 個月</a><a href="channels-bt-6.html" class="">6 個月</a><a href="channels-bt-12.html" class="active">12 個月</a><a href="channels-bt-all.html" class="">全部</a>
+</div>
+<div class="panel section" id="scorecard-backtest">
+  
+  <div class="muted small">資料範圍 2025-09-23 00:17 → 2026-09-23 22:41 · 時段 最近 12 個月（按 posted_at）</div>
+  
+  
+<div class="table-wrap"><table class="table">
+  <thead><tr>
+    <th>頻道</th><th class="num">注數</th><th class="num">W-L-P</th><th class="num">勝率</th>
+    <th class="num">u</th><th class="num">HK$</th><th class="num">假設賠率</th><th>首</th><th>尾</th>
+  </tr></thead>
+  <tbody>
+  
+    <tr>
+      <td>悅悅精選推薦⚽️</td>
+      <td class="num">189</td><td class="num">111-68-10</td><td class="num">62.0%</td>
+      
+      <td class="num pos">+25.90</td><td class="num pos">+12,950</td>
+      <td class="num muted">189</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>瑤瑤uu球球⚽️</td>
+      <td class="num">410</td><td class="num">221-168-21</td><td class="num">56.8%</td>
+      
+      <td class="num pos">+18.50</td><td class="num pos">+9,250</td>
+      <td class="num muted">410</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>快速了解</td>
+      <td class="num">258</td><td class="num">141-103-14</td><td class="num">57.8%</td>
+      
+      <td class="num pos">+15.45</td><td class="num pos">+7,725</td>
+      <td class="num muted">258</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>kiki茶茶谷</td>
+      <td class="num">133</td><td class="num">74-50-9</td><td class="num">59.7%</td>
+      
+      <td class="num pos">+14.70</td><td class="num pos">+7,350</td>
+      <td class="num muted">133</td><td class="small muted">2026-01-11</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>球探分析師｜獨家猛料</td>
+      <td class="num">212</td><td class="num">111-86-15</td><td class="num">56.3%</td>
+      
+      <td class="num pos">+10.45</td><td class="num pos">+5,225</td>
+      <td class="num muted">211</td><td class="small muted">2026-02-24</td><td class="small muted">2026-09-17</td>
+      
+    </tr>
+  
+    <tr>
+      <td>十三⚽️🏀初盤tips️️🇭🇰</td>
+      <td class="num">33</td><td class="num">18-12-3</td><td class="num">60.0%</td>
+      
+      <td class="num pos">+5.75</td><td class="num pos">+2,875</td>
+      <td class="num muted">33</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-09</td>
+      
+    </tr>
+  
+    <tr>
+      <td>世界杯 足球推单 红单预测</td>
+      <td class="num">119</td><td class="num">61-51-7</td><td class="num">54.5%</td>
+      
+      <td class="num pos">+3.91</td><td class="num pos">+1,955</td>
+      <td class="num muted">117</td><td class="small muted">2026-01-04</td><td class="small muted">2026-09-20</td>
+      
+    </tr>
+  
+    <tr>
+      <td>小太陽東方紅-紅遍天</td>
+      <td class="num">161</td><td class="num">84-69-8</td><td class="num">54.9%</td>
+      
+      <td class="num pos">+2.85</td><td class="num pos">+1,425</td>
+      <td class="num muted">161</td><td class="small muted">2026-01-07</td><td class="small muted">2026-09-22</td>
+      
+    </tr>
+  
+    <tr>
+      <td>上水⚽️🎣🦀🐋2</td>
+      <td class="num">24</td><td class="num">13-10-1</td><td class="num">56.5%</td>
+      
+      <td class="num pos">+2.75</td><td class="num pos">+1,375</td>
+      <td class="num muted">24</td><td class="small muted">2026-01-03</td><td class="small muted">2026-08-08</td>
+      
+    </tr>
+  
+    <tr>
+      <td>心水哥免費心水貼士推薦</td>
+      <td class="num">163</td><td class="num">83-69-11</td><td class="num">54.6%</td>
+      
+      <td class="num pos">+0.95</td><td class="num pos">+475</td>
+      <td class="num muted">163</td><td class="small muted">2026-04-30</td><td class="small muted">2026-09-22</td>
+      
+    </tr>
+  
+    <tr>
+      <td>足籃記</td>
+      <td class="num">412</td><td class="num">224-180-8</td><td class="num">55.4%</td>
+      
+      <td class="num neg">-0.05</td><td class="num neg">-25</td>
+      <td class="num muted">412</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-20</td>
+      
+    </tr>
+  
+    <tr>
+      <td>港澳台珠三角心水料</td>
+      <td class="num">115</td><td class="num">59-48-8</td><td class="num">55.1%</td>
+      
+      <td class="num neg">-0.15</td><td class="num neg">-75</td>
+      <td class="num muted">115</td><td class="small muted">2026-01-20</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>Football ⚽️初盤大隊長</td>
+      <td class="num">4</td><td class="num">2-2-0</td><td class="num">50.0%</td>
+      
+      <td class="num neg">-0.65</td><td class="num neg">-325</td>
+      <td class="num muted">4</td><td class="small muted">2026-01-03</td><td class="small muted">2026-01-04</td>
+      
+    </tr>
+  
+    <tr>
+      <td>球場ATM</td>
+      <td class="num">3</td><td class="num">1-2-0</td><td class="num">33.3%</td>
+      
+      <td class="num neg">-1.10</td><td class="num neg">-550</td>
+      <td class="num muted">3</td><td class="small muted">2026-01-20</td><td class="small muted">2026-08-30</td>
+      
+    </tr>
+  
+    <tr>
+      <td>🔥牛B心水🔥</td>
+      <td class="num">84</td><td class="num">43-40-1</td><td class="num">51.8%</td>
+      
+      <td class="num neg">-1.17</td><td class="num neg">-585</td>
+      <td class="num muted">70</td><td class="small muted">2026-01-11</td><td class="small muted">2026-09-17</td>
+      
+    </tr>
+  
+    <tr>
+      <td>💡阿拉丁x足球心水💡</td>
+      <td class="num">12</td><td class="num">5-7-0</td><td class="num">41.7%</td>
+      
+      <td class="num neg">-2.45</td><td class="num neg">-1,225</td>
+      <td class="num muted">12</td><td class="small muted">2026-01-04</td><td class="small muted">2026-09-16</td>
+      
+    </tr>
+  
+    <tr>
+      <td>瑶姐赛事笔记</td>
+      <td class="num">42</td><td class="num">21-20-1</td><td class="num">51.2%</td>
+      
+      <td class="num neg">-3.25</td><td class="num neg">-1,625</td>
+      <td class="num muted">42</td><td class="small muted">2026-08-28</td><td class="small muted">2026-09-22</td>
+      
+    </tr>
+  
+    <tr>
+      <td>馬會波經情報站 📈</td>
+      <td class="num">179</td><td class="num">89-80-10</td><td class="num">52.7%</td>
+      
+      <td class="num neg">-3.43</td><td class="num neg">-1,715</td>
+      <td class="num muted">173</td><td class="small muted">2026-03-19</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>婷姐【心水飛】殺狗會</td>
+      <td class="num">428</td><td class="num">221-188-19</td><td class="num">54.0%</td>
+      
+      <td class="num neg">-3.85</td><td class="num neg">-1,925</td>
+      <td class="num muted">428</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-18</td>
+      
+    </tr>
+  
+    <tr>
+      <td>@landguygamble</td>
+      <td class="num">271</td><td class="num">132-122-17</td><td class="num">52.0%</td>
+      
+      <td class="num neg">-5.98</td><td class="num neg">-2,990</td>
+      <td class="num muted">10</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>⚽️💓米米足球心水分享💓⚽️🎖</td>
+      <td class="num">22</td><td class="num">7-15-0</td><td class="num">31.8%</td>
+      
+      <td class="num neg">-6.60</td><td class="num neg">-3,300</td>
+      <td class="num muted">22</td><td class="small muted">2026-01-15</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>賭俠2026•化骨龍投注紀錄</td>
+      <td class="num">97</td><td class="num">44-50-3</td><td class="num">46.8%</td>
+      
+      <td class="num neg">-6.99</td><td class="num neg">-3,495</td>
+      <td class="num muted">2</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-19</td>
+      
+    </tr>
+  
+    <tr>
+      <td>奶龍哥 心水⚽️</td>
+      <td class="num">182</td><td class="num">90-87-5</td><td class="num">50.8%</td>
+      
+      <td class="num neg">-7.75</td><td class="num neg">-3,875</td>
+      <td class="num muted">69</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-22</td>
+      
+    </tr>
+  
+    <tr>
+      <td>足球賽事⚽️KK貼士post區🇭🇰</td>
+      <td class="num">151</td><td class="num">70-71-10</td><td class="num">49.6%</td>
+      
+      <td class="num neg">-8.00</td><td class="num neg">-4,000</td>
+      <td class="num muted">151</td><td class="small muted">2026-06-12</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>182体育 足球推单 🫥 足球比赛 体育电竞</td>
+      <td class="num">225</td><td class="num">114-105-6</td><td class="num">52.1%</td>
+      
+      <td class="num neg">-8.35</td><td class="num neg">-4,175</td>
+      <td class="num muted">186</td><td class="small muted">2026-01-08</td><td class="small muted">2026-09-17</td>
+      
+    </tr>
+  
+    <tr>
+      <td>馬屎黑集中營🖤</td>
+      <td class="num">277</td><td class="num">131-130-16</td><td class="num">50.2%</td>
+      
+      <td class="num neg">-8.73</td><td class="num neg">-4,365</td>
+      <td class="num muted">204</td><td class="small muted">2026-01-09</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>阿木足球心水實錄✍🏻</td>
+      <td class="num">334</td><td class="num">161-145-28</td><td class="num">52.6%</td>
+      
+      <td class="num neg">-10.74</td><td class="num neg">-5,370</td>
+      <td class="num muted">0</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>足球精英⚽️友友推薦</td>
+      <td class="num">474</td><td class="num">250-212-12</td><td class="num">54.1%</td>
+      
+      <td class="num neg">-10.85</td><td class="num neg">-5,425</td>
+      <td class="num muted">474</td><td class="small muted">2026-01-04</td><td class="small muted">2026-09-20</td>
+      
+    </tr>
+  
+    <tr>
+      <td>HK🇭🇰 港女必勝料</td>
+      <td class="num">301</td><td class="num">156-137-8</td><td class="num">53.2%</td>
+      
+      <td class="num neg">-11.60</td><td class="num neg">-5,800</td>
+      <td class="num muted">301</td><td class="small muted">2026-01-04</td><td class="small muted">2026-09-22</td>
+      
+    </tr>
+  
+    <tr>
+      <td>太子馬會出糧🉐｜心水推介</td>
+      <td class="num">362</td><td class="num">180-164-18</td><td class="num">52.3%</td>
+      
+      <td class="num neg">-13.78</td><td class="num neg">-6,890</td>
+      <td class="num muted">0</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>AI足球⚡️ 实时推送</td>
+      <td class="num">127</td><td class="num">53-62-12</td><td class="num">46.1%</td>
+      
+      <td class="num neg">-14.50</td><td class="num neg">-7,250</td>
+      <td class="num muted">127</td><td class="small muted">2026-01-31</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>聞西免費波馬心水AV交流</td>
+      <td class="num">126</td><td class="num">52-64-10</td><td class="num">44.8%</td>
+      
+      <td class="num neg">-14.95</td><td class="num neg">-7,475</td>
+      <td class="num muted">9</td><td class="small muted">2026-01-04</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>⚽️大天二猛料心水台💦</td>
+      <td class="num">444</td><td class="num">215-206-23</td><td class="num">51.1%</td>
+      
+      <td class="num neg">-19.70</td><td class="num neg">-9,850</td>
+      <td class="num muted">1</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>晴姐•心水•Tips🇭🇰</td>
+      <td class="num">255</td><td class="num">124-122-9</td><td class="num">50.4%</td>
+      
+      <td class="num neg">-20.80</td><td class="num neg">-10,400</td>
+      <td class="num muted">255</td><td class="small muted">2026-01-14</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>@boyboyboytips</td>
+      <td class="num">485</td><td class="num">239-245-1</td><td class="num">49.4%</td>
+      
+      <td class="num neg">-21.60</td><td class="num neg">-10,800</td>
+      <td class="num muted">3</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>安迪波馬心水實錄</td>
+      <td class="num">407</td><td class="num">202-184-21</td><td class="num">52.3%</td>
+      
+      <td class="num neg">-29.40</td><td class="num neg">-14,700</td>
+      <td class="num muted">407</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>臉子哥✨精裝追女仔日記✨</td>
+      <td class="num">792</td><td class="num">366-379-47</td><td class="num">49.1%</td>
+      
+      <td class="num neg">-34.17</td><td class="num neg">-17,085</td>
+      <td class="num muted">13</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>🇫🇷法國佬．波馬心水分享🟢</td>
+      <td class="num">425</td><td class="num">207-202-16</td><td class="num">50.6%</td>
+      
+      <td class="num neg">-37.28</td><td class="num neg">-18,640</td>
+      <td class="num muted">2</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>暴龍足球賽馬2026🦖</td>
+      <td class="num">353</td><td class="num">151-194-8</td><td class="num">43.8%</td>
+      
+      <td class="num neg">-38.42</td><td class="num neg">-19,210</td>
+      <td class="num muted">3</td><td class="small muted">2026-01-04</td><td class="small muted">2026-09-14</td>
+      
+    </tr>
+  
+    <tr>
+      <td>🇧🇷巴西仔心水🇧🇷</td>
+      <td class="num">565</td><td class="num">246-280-39</td><td class="num">46.8%</td>
+      
+      <td class="num neg">-40.26</td><td class="num neg">-20,130</td>
+      <td class="num muted">40</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>🐯曹達華辦案實錄2026⚽️🐴</td>
+      <td class="num">507</td><td class="num">225-261-21</td><td class="num">46.3%</td>
+      
+      <td class="num neg">-61.28</td><td class="num neg">-30,640</td>
+      <td class="num muted">4</td><td class="small muted">2026-01-03</td><td class="small muted">2026-09-21</td>
+      
+    </tr>
+  
+    <tr>
+      <td>2026美加墨世界杯共贏🇭🇰</td>
+      <td class="num">894</td><td class="num">410-429-55</td><td class="num">48.9%</td>
+      
+      <td class="num neg">-72.35</td><td class="num neg">-36,175</td>
+      <td class="num muted">894</td><td class="small muted">2026-02-28</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+    <tr>
+      <td>至尊師傅🌸獨家台</td>
+      <td class="num">549</td><td class="num">246-294-9</td><td class="num">45.6%</td>
+      
+      <td class="num neg">-72.69</td><td class="num neg">-36,345</td>
+      <td class="num muted">4</td><td class="small muted">2026-01-02</td><td class="small muted">2026-09-23</td>
+      
+    </tr>
+  
+  </tbody>
+  <tfoot>
+    
+    <tr>
+      <th>合計 TOTAL</th><th class="num">11606</th><th class="num">5653-5413-540</th><th class="num">51.1%</th>
+      
+      <th class="num neg">-491.67</th><th class="num">-245,835</th><th class="num">6139</th><th></th><th></th>
+      
+    </tr>
+  </tfoot>
+</table></div>
+
+  <div class="note">
+  Backtest：bt_picks counted=1（獨立 HKJC 賽果評分、賽前）；冇真實賠率就假設 1.90（「假設賠率」欄 = 用咗假設嘅注數）。
+  </div>
+</div>
+
+  </main>
+  <footer class="footer">
+    唯讀 · Live ≠ Backtest（唔會混）· Tipsme 另計 · HKJC u：冇 HKJC 賠率嘅贏波 = 0u · 頻道計分 1u = HK$500（真錢注 1u = HK$200）· SQLite ro · PUBLIC · 頁面時間 2027-01-02 19:36 HKT
+  </footer>
+  <script src="static/sort.js" defer></script>
+<!-- algowise-theme -->
+<script src="static/algowise-theme.js" defer></script>
+</body>
+</html>
